@@ -1,0 +1,80 @@
+{
+  "active_model_id": 3,
+  "models": [
+    {
+      "id": 1,
+      "name": "Musculus Rat Detector (House Rat)",
+      "path": "/home/yohan/rat_detection/models/best.torchscript",
+      "type": "torchscript",
+      "img_size": 320,
+      "confidence_day": 0.25,
+      "confidence_night": 0.20,
+      "high_confidence_threshold": 0.35,
+      "description": "Custom trained on house rats – highest accuracy, slower FPS"
+    },
+    {
+      "id": 2,
+      "name": "YOLOv8s (Small)",
+      "path": "/home/yohan/rat_detection/models/yolov8s.pt",
+      "type": "pytorch",
+      "img_size": 320,
+      "confidence_day": 0.20,
+      "confidence_night": 0.15,
+      "high_confidence_threshold": 0.30,
+      "description": "Balanced speed/accuracy – fallback option"
+    },
+    {
+      "id": 3,
+      "name": "YOLOv8n-Pose (Nano-Fast)",
+      "path": "/home/yohan/rat_detection/models/yolov8n-pose.onnx",
+      "type": "onnx",
+      "img_size": 416,
+      "confidence_day": 0.35,
+      "confidence_night": 0.30,
+      "high_confidence_threshold": 0.60,
+      "description": "Production speed demon – 45 fps on Pi 5"
+    },
+    {
+      "id": 4,
+      "name": "Vaxel Rat Detector",
+      "path": "/home/yohan/rat_detection/models/vaxel_rat_detector/weights/best.pt",
+      "type": "pytorch",
+      "img_size": 416,
+      "confidence_day": 0.20,
+      "confidence_night": 0.15,
+      "high_confidence_threshold": 0.30,
+      "description": "Roboflow weights – medium accuracy"
+    },
+    {
+      "id": 5,
+      "name": "YOLOv8n (Nano-PyTorch)",
+      "path": "/home/yohan/rat_detection/models/yolov8n.pt",
+      "type": "pytorch",
+      "img_size": 320,
+      "confidence_day": 0.25,
+      "confidence_night": 0.20,
+      "high_confidence_threshold": 0.35,
+      "description": "Legacy nano – keep for comparison"
+    },
+    {
+      "id": 6,
+      "name": "MobileNetV3-Insect-96",
+      "path": "/home/yohan/rat_detection/models/insect_mobilenetv3_96.onnx",
+      "type": "onnx",
+      "img_size": 96,
+      "confidence_day": 0.40,
+      "confidence_night": 0.40,
+      "high_confidence_threshold": 0.70,
+      "description": "Second-stage insect classifier (not used yet)"
+    }
+  ],
+  "settings": {
+    "resolution": [640, 480],
+    "fps": 15,
+    "flip": "both",
+    "brightness_threshold": 80,
+    "jpeg_quality": 70,
+    "detection_interval": 1,
+    "box_persistence_seconds": 2.5
+  }
+}

@@ -1,0 +1,851 @@
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 30% ━━━╸──────── 6.5/21.5MB 302.1KB/s 29.3s<50.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 30% ━━━╸──────── 6.6/21.5MB 259.5KB/s 29.6s<59.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 31% ━━━╸──────── 6.6/21.5MB 191.3KB/s 30.3s<1:20[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 31% ━━━╸──────── 6.6/21.5MB 174.4KB/s 30.5s<1:28[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 31% ━━━╸──────── 6.6/21.5MB 126.8KB/s 31.8s<2:00[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 31% ━━━╸──────── 6.7/21.5MB 126.4KB/s 32.2s<2:00[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 31% ━━━╸──────── 6.7/21.5MB 123.4KB/s 32.4s<2:03[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 31% ━━━╸──────── 6.8/21.5MB 200.1KB/s 32.6s<1:16[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 32% ━━━╸──────── 6.8/21.5MB 288.1KB/s 32.7s<52.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 32% ━━━╸──────── 6.9/21.5MB 412.5KB/s 32.8s<36.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 32% ━━━╸──────── 7.0/21.5MB 409.6KB/s 32.9s<36.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 32% ━━━╸──────── 7.0/21.5MB 411.9KB/s 33.0s<36.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 33% ━━━╸──────── 7.1/21.5MB 476.6KB/s 33.2s<31.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 33% ━━━╸──────── 7.2/21.5MB 529.1KB/s 33.3s<27.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 34% ━━━━──────── 7.2/21.5MB 629.8KB/s 33.4s<23.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 34% ━━━━──────── 7.3/21.5MB 676.4KB/s 33.5s<21.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 34% ━━━━──────── 7.4/21.5MB 730.6KB/s 33.6s<19.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 35% ━━━━──────── 7.6/21.5MB 1005.2KB/s 33.7s<14.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 36% ━━━━──────── 7.7/21.5MB 686.7KB/s 33.9s<20.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 36% ━━━━──────── 7.7/21.5MB 676.3KB/s 34.0s<20.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 36% ━━━━──────── 7.8/21.5MB 507.2KB/s 34.2s<27.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 36% ━━━━──────── 7.8/21.5MB 396.2KB/s 34.4s<35.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 36% ━━━━──────── 7.8/21.5MB 369.3KB/s 34.5s<38.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 36% ━━━━──────── 7.9/21.5MB 366.9KB/s 34.7s<38.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 37% ━━━━──────── 7.9/21.5MB 376.2KB/s 34.8s<37.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 37% ━━━━──────── 7.9/21.5MB 363.7KB/s 34.9s<38.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 37% ━━━━──────── 8.0/21.5MB 430.7KB/s 35.0s<32.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 37% ━━━━──────── 8.1/21.5MB 465.9KB/s 35.1s<29.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 38% ━━━━╸─────── 8.2/21.5MB 568.1KB/s 35.2s<24.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 38% ━━━━╸─────── 8.2/21.5MB 538.3KB/s 35.4s<25.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 38% ━━━━╸─────── 8.3/21.5MB 442.1KB/s 35.6s<30.7s[2025-11-21 22:28:53] ==========================================
+[2025-11-21 22:28:53] Auto-start script triggered
+[2025-11-21 22:28:53] ✓ Connected to WiFi: M7PRO
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 38% ━━━━╸─────── 8.3/21.5MB 348.2KB/s 35.8s<39.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 39% ━━━━╸─────── 8.4/21.5MB 369.6KB/s 35.9s<36.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 39% ━━━━╸─────── 8.4/21.5MB 381.1KB/s 36.0s<35.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 39% ━━━━╸─────── 8.5/21.5MB 374.8KB/s 36.2s<35.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 40% ━━━━╸─────── 8.5/21.5MB 364.8KB/s 36.4s<36.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 40% ━━━━╸─────── 8.6/21.5MB 334.8KB/s 36.6s<39.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 40% ━━━━╸─────── 8.6/21.5MB 292.9KB/s 36.8s<45.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 40% ━━━━╸─────── 8.6/21.5MB 256.9KB/s 36.9s<51.4s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 40% ━━━━╸─────── 8.7/21.5MB 257.9KB/s 37.1s<51.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 40% ━━━━╸─────── 8.7/21.5MB 277.1KB/s 37.2s<47.4s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 41% ━━━━╸─────── 8.7/21.5MB 239.1KB/s 37.4s<54.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 41% ━━━━╸─────── 8.8/21.5MB 207.8KB/s 37.5s<1:03[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 41% ━━━━╸─────── 8.8/21.5MB 218.6KB/s 37.7s<59.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 41% ━━━━╸─────── 8.8/21.5MB 193.2KB/s 37.9s<1:07[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 41% ━━━━╸─────── 8.9/21.5MB 173.3KB/s 38.1s<1:15[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 41% ━━━━╸─────── 8.9/21.5MB 215.1KB/s 38.3s<1:00[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 41% ━━━━╸─────── 8.9/21.5MB 200.4KB/s 38.4s<1:04[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 42% ━━━━━─────── 9.0/21.5MB 212.2KB/s 38.6s<1:01[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 42% ━━━━━─────── 9.0/21.5MB 187.8KB/s 38.8s<1:08[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 42% ━━━━━─────── 9.0/21.5MB 169.2KB/s 38.9s<1:16[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 42% ━━━━━─────── 9.1/21.5MB 196.2KB/s 39.1s<1:05[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 42% ━━━━━─────── 9.1/21.5MB 177.2KB/s 39.3s<1:12[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 42% ━━━━━─────── 9.2/21.5MB 234.0KB/s 39.4s<54.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 43% ━━━━━─────── 9.2/21.5MB 203.7KB/s 39.6s<1:02[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 43% ━━━━━─────── 9.2/21.5MB 181.5KB/s 39.8s<1:10[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 43% ━━━━━─────── 9.3/21.5MB 239.0KB/s 40.0s<52.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 43% ━━━━━─────── 9.3/21.5MB 287.6KB/s 40.1s<43.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 44% ━━━━━─────── 9.5/21.5MB 1.4MB/s 40.2s<8.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 44% ━━━━━─────── 9.6/21.5MB 1.2MB/s 40.3s<9.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 45% ━━━━━─────── 9.7/21.5MB 1.2MB/s 40.4s<10.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 45% ━━━━━─────── 9.8/21.5MB 387.5KB/s 40.5s<31.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 46% ━━━━━╸────── 9.9/21.5MB 518.9KB/s 40.6s<23.0s[2025-11-21 22:28:58] Checking internet connection...
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 46% ━━━━━╸────── 10.0/21.5MB 489.2KB/s 40.8s<24.3s[2025-11-21 22:28:59] ✓ Internet connection verified
+[2025-11-21 22:28:59] ℹ Stream already running
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 46% ━━━━━╸────── 10.0/21.5MB 374.5KB/s 41.2s<31.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 46% ━━━━━╸────── 10.0/21.5MB 321.0KB/s 41.3s<36.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 47% ━━━━━╸────── 10.1/21.5MB 308.3KB/s 41.5s<38.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 47% ━━━━━╸────── 10.1/21.5MB 313.9KB/s 41.6s<37.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 47% ━━━━━╸────── 10.2/21.5MB 381.1KB/s 41.7s<30.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 47% ━━━━━╸────── 10.2/21.5MB 384.4KB/s 41.8s<30.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 47% ━━━━━╸────── 10.2/21.5MB 334.8KB/s 41.9s<34.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 48% ━━━━━╸────── 10.3/21.5MB 393.5KB/s 42.1s<29.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 48% ━━━━━╸────── 10.4/21.5MB 524.5KB/s 42.2s<21.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 49% ━━━━━╸────── 10.5/21.5MB 565.1KB/s 42.3s<20.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 49% ━━━━━╸────── 10.6/21.5MB 594.9KB/s 42.4s<18.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 49% ━━━━━╸────── 10.6/21.5MB 566.1KB/s 42.6s<19.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 49% ━━━━━╸────── 10.7/21.5MB 489.2KB/s 42.7s<22.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 50% ━━━━━╸────── 10.7/21.5MB 436.9KB/s 42.9s<25.4s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 50% ━━━━━╸────── 10.7/21.5MB 423.1KB/s 43.0s<26.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 50% ━━━━━━────── 10.8/21.5MB 401.8KB/s 43.2s<27.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 50% ━━━━━━────── 10.9/21.5MB 348.2KB/s 43.4s<31.4s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 51% ━━━━━━────── 10.9/21.5MB 375.3KB/s 43.5s<29.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 51% ━━━━━━────── 10.9/21.5MB 374.8KB/s 43.6s<29.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 51% ━━━━━━────── 11.0/21.5MB 381.0KB/s 43.7s<28.4s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 51% ━━━━━━────── 11.0/21.5MB 354.3KB/s 43.8s<30.4s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 51% ━━━━━━────── 11.1/21.5MB 420.6KB/s 44.0s<25.4s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 52% ━━━━━━────── 11.2/21.5MB 469.7KB/s 44.1s<22.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 52% ━━━━━━────── 11.2/21.5MB 507.5KB/s 44.2s<20.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 52% ━━━━━━────── 11.3/21.5MB 414.7KB/s 44.4s<25.4s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 52% ━━━━━━────── 11.3/21.5MB 391.1KB/s 44.5s<26.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 53% ━━━━━━────── 11.3/21.5MB 322.1KB/s 44.7s<32.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 53% ━━━━━━────── 11.4/21.5MB 275.0KB/s 44.8s<37.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 53% ━━━━━━────── 11.4/21.5MB 242.2KB/s 44.9s<43.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 53% ━━━━━━────── 11.4/21.5MB 220.9KB/s 45.1s<47.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 53% ━━━━━━────── 11.4/21.5MB 229.8KB/s 45.2s<45.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 53% ━━━━━━────── 11.5/21.5MB 239.7KB/s 45.4s<43.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 53% ━━━━━━────── 11.5/21.5MB 211.9KB/s 45.6s<48.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 54% ━━━━━━────── 11.5/21.5MB 188.0KB/s 45.9s<54.4s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 54% ━━━━━━────── 11.6/21.5MB 205.0KB/s 46.1s<49.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 54% ━━━━━━────── 11.6/21.5MB 181.0KB/s 46.3s<56.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 54% ━━━━━━────── 11.7/21.5MB 165.6KB/s 46.6s<1:01[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 54% ━━━━━━╸───── 11.7/21.5MB 195.5KB/s 46.8s<51.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 54% ━━━━━━╸───── 11.7/21.5MB 174.1KB/s 46.9s<57.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 55% ━━━━━━╸───── 11.8/21.5MB 194.3KB/s 47.1s<51.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 55% ━━━━━━╸───── 11.8/21.5MB 176.0KB/s 47.3s<56.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 55% ━━━━━━╸───── 11.8/21.5MB 195.3KB/s 47.5s<50.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 55% ━━━━━━╸───── 11.8/21.5MB 177.9KB/s 47.6s<55.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 55% ━━━━━━╸───── 11.9/21.5MB 193.0KB/s 47.8s<51.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 55% ━━━━━━╸───── 11.9/21.5MB 179.0KB/s 48.0s<55.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 55% ━━━━━━╸───── 12.0/21.5MB 254.7KB/s 48.1s<38.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 56% ━━━━━━╸───── 12.0/21.5MB 392.3KB/s 48.2s<24.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 56% ━━━━━━╸───── 12.1/21.5MB 434.0KB/s 48.3s<22.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 57% ━━━━━━╸───── 12.2/21.5MB 518.3KB/s 48.4s<18.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 57% ━━━━━━╸───── 12.3/21.5MB 618.1KB/s 48.6s<15.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 58% ━━━━━━╸───── 12.4/21.5MB 683.1KB/s 48.7s<13.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 58% ━━━━━━╸───── 12.5/21.5MB 979.1KB/s 48.8s<9.4s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 59% ━━━━━━━───── 12.6/21.5MB 689.7KB/s 49.0s<13.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 59% ━━━━━━━───── 12.7/21.5MB 605.7KB/s 49.1s<15.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 59% ━━━━━━━───── 12.8/21.5MB 561.9KB/s 49.4s<15.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 59% ━━━━━━━───── 12.8/21.5MB 436.9KB/s 49.5s<20.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 60% ━━━━━━━───── 12.8/21.5MB 356.0KB/s 49.7s<25.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 60% ━━━━━━━───── 12.9/21.5MB 308.4KB/s 49.8s<28.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 60% ━━━━━━━───── 12.9/21.5MB 331.4KB/s 49.9s<26.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 60% ━━━━━━━───── 12.9/21.5MB 339.9KB/s 50.0s<25.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 60% ━━━━━━━───── 13.0/21.5MB 351.8KB/s 50.1s<24.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 60% ━━━━━━━───── 13.0/21.5MB 334.7KB/s 50.3s<26.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 61% ━━━━━━━───── 13.1/21.5MB 341.0KB/s 50.4s<25.4s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 61% ━━━━━━━───── 13.1/21.5MB 359.0KB/s 50.6s<24.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 61% ━━━━━━━───── 13.2/21.5MB 360.9KB/s 50.7s<23.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 61% ━━━━━━━───── 13.2/21.5MB 346.8KB/s 50.9s<24.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 62% ━━━━━━━───── 13.3/21.5MB 477.3KB/s 51.0s<17.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 62% ━━━━━━━───── 13.4/21.5MB 626.5KB/s 51.1s<13.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 63% ━━━━━━━╸──── 13.5/21.5MB 702.0KB/s 51.2s<11.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 63% ━━━━━━━╸──── 13.6/21.5MB 666.8KB/s 51.4s<12.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 63% ━━━━━━━╸──── 13.6/21.5MB 514.2KB/s 51.5s<15.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 63% ━━━━━━━╸──── 13.7/21.5MB 444.5KB/s 51.6s<18.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 64% ━━━━━━━╸──── 13.7/21.5MB 351.6KB/s 51.8s<22.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 64% ━━━━━━━╸──── 13.8/21.5MB 352.3KB/s 52.0s<22.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 64% ━━━━━━━╸──── 13.8/21.5MB 350.5KB/s 52.2s<22.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 64% ━━━━━━━╸──── 13.9/21.5MB 303.5KB/s 52.4s<25.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 64% ━━━━━━━╸──── 13.9/21.5MB 271.8KB/s 52.5s<28.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 65% ━━━━━━━╸──── 13.9/21.5MB 236.0KB/s 52.7s<33.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 65% ━━━━━━━╸──── 13.9/21.5MB 191.4KB/s 52.9s<40.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 65% ━━━━━━━╸──── 14.0/21.5MB 181.7KB/s 53.1s<42.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 65% ━━━━━━━╸──── 14.0/21.5MB 201.7KB/s 53.2s<38.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 65% ━━━━━━━╸──── 14.0/21.5MB 191.2KB/s 53.4s<40.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 65% ━━━━━━━╸──── 14.0/21.5MB 172.8KB/s 53.5s<44.4s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 65% ━━━━━━━╸──── 14.1/21.5MB 157.9KB/s 53.7s<48.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 65% ━━━━━━━╸──── 14.1/21.5MB 179.7KB/s 53.9s<42.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 66% ━━━━━━━╸──── 14.1/21.5MB 171.3KB/s 54.1s<44.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 66% ━━━━━━━╸──── 14.2/21.5MB 158.0KB/s 54.2s<47.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 66% ━━━━━━━╸──── 14.2/21.5MB 148.4KB/s 54.4s<50.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 66% ━━━━━━━╸──── 14.2/21.5MB 180.6KB/s 54.6s<41.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 66% ━━━━━━━╸──── 14.2/21.5MB 165.7KB/s 54.8s<45.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 66% ━━━━━━━╸──── 14.3/21.5MB 189.2KB/s 54.9s<39.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 66% ━━━━━━━╸──── 14.3/21.5MB 172.0KB/s 55.1s<43.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 67% ━━━━━━━╸──── 14.3/21.5MB 194.8KB/s 55.3s<37.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 67% ━━━━━━━━──── 14.4/21.5MB 175.5KB/s 55.4s<41.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 67% ━━━━━━━━──── 14.4/21.5MB 161.6KB/s 55.6s<45.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 67% ━━━━━━━━──── 14.4/21.5MB 190.3KB/s 55.8s<38.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 67% ━━━━━━━━──── 14.5/21.5MB 209.1KB/s 56.0s<34.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 67% ━━━━━━━━──── 14.5/21.5MB 317.5KB/s 56.1s<22.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 68% ━━━━━━━━──── 14.6/21.5MB 462.9KB/s 56.2s<15.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 68% ━━━━━━━━──── 14.7/21.5MB 596.8KB/s 56.3s<11.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 69% ━━━━━━━━──── 14.8/21.5MB 671.7KB/s 56.4s<10.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 69% ━━━━━━━━──── 15.0/21.5MB 760.5KB/s 56.6s<8.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 70% ━━━━━━━━──── 15.1/21.5MB 766.5KB/s 56.7s<8.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 70% ━━━━━━━━──── 15.2/21.5MB 1.0MB/s 56.8s<6.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 71% ━━━━━━━━──── 15.2/21.5MB 694.1KB/s 56.9s<9.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 71% ━━━━━━━━╸─── 15.3/21.5MB 654.9KB/s 57.0s<9.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 71% ━━━━━━━━╸─── 15.3/21.5MB 519.2KB/s 57.3s<12.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 71% ━━━━━━━━╸─── 15.4/21.5MB 382.3KB/s 57.6s<16.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 71% ━━━━━━━━╸─── 15.4/21.5MB 355.4KB/s 57.8s<17.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 72% ━━━━━━━━╸─── 15.4/21.5MB 286.1KB/s 57.9s<21.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 72% ━━━━━━━━╸─── 15.5/21.5MB 284.8KB/s 58.1s<21.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 72% ━━━━━━━━╸─── 15.5/21.5MB 304.6KB/s 58.3s<20.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 72% ━━━━━━━━╸─── 15.6/21.5MB 324.7KB/s 58.5s<18.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 73% ━━━━━━━━╸─── 15.6/21.5MB 340.1KB/s 58.6s<17.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 73% ━━━━━━━━╸─── 15.7/21.5MB 347.2KB/s 58.7s<17.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 73% ━━━━━━━━╸─── 15.7/21.5MB 316.6KB/s 58.9s<18.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 73% ━━━━━━━━╸─── 15.8/21.5MB 397.5KB/s 59.0s<14.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 74% ━━━━━━━━╸─── 15.9/21.5MB 473.3KB/s 59.1s<12.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 74% ━━━━━━━━╸─── 15.9/21.5MB 430.0KB/s 59.2s<13.4s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 74% ━━━━━━━━╸─── 15.9/21.5MB 335.0KB/s 59.4s<17.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 74% ━━━━━━━━╸─── 16.0/21.5MB 374.4KB/s 59.6s<15.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 74% ━━━━━━━━╸─── 16.0/21.5MB 350.9KB/s 59.8s<16.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 75% ━━━━━━━━╸─── 16.1/21.5MB 359.4KB/s 59.9s<15.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 75% ━━━━━━━━╸─── 16.2/21.5MB 390.9KB/s 1:00<14.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 75% ━━━━━━━━━─── 16.2/21.5MB 448.7KB/s 1:00<12.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 76% ━━━━━━━━━─── 16.3/21.5MB 540.4KB/s 1:00<9.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 76% ━━━━━━━━━─── 16.4/21.5MB 455.0KB/s 1:00<11.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 76% ━━━━━━━━━─── 16.4/21.5MB 375.9KB/s 1:01<14.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 76% ━━━━━━━━━─── 16.4/21.5MB 270.9KB/s 1:01<19.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 76% ━━━━━━━━━─── 16.4/21.5MB 226.5KB/s 1:02<23.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 76% ━━━━━━━━━─── 16.5/21.5MB 240.9KB/s 1:02<21.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 77% ━━━━━━━━━─── 16.5/21.5MB 202.2KB/s 1:02<25.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 77% ━━━━━━━━━─── 16.5/21.5MB 216.5KB/s 1:02<23.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 77% ━━━━━━━━━─── 16.6/21.5MB 189.3KB/s 1:02<26.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 77% ━━━━━━━━━─── 16.6/21.5MB 178.7KB/s 1:03<28.4s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 77% ━━━━━━━━━─── 16.6/21.5MB 163.0KB/s 1:03<31.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 77% ━━━━━━━━━─── 16.7/21.5MB 226.8KB/s 1:03<22.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 77% ━━━━━━━━━─── 16.7/21.5MB 196.5KB/s 1:03<25.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 78% ━━━━━━━━━─── 16.7/21.5MB 177.7KB/s 1:03<27.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 78% ━━━━━━━━━─── 16.8/21.5MB 231.7KB/s 1:03<21.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 78% ━━━━━━━━━─── 16.8/21.5MB 205.1KB/s 1:04<23.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 78% ━━━━━━━━━─── 16.8/21.5MB 215.7KB/s 1:04<22.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 78% ━━━━━━━━━─── 16.9/21.5MB 225.5KB/s 1:04<21.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 79% ━━━━━━━━━─── 17.0/21.5MB 330.8KB/s 1:04<14.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 79% ━━━━━━━━━─── 17.0/21.5MB 457.8KB/s 1:04<10.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 79% ━━━━━━━━━╸── 17.1/21.5MB 492.0KB/s 1:04<9.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 80% ━━━━━━━━━╸── 17.2/21.5MB 578.6KB/s 1:04<7.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 80% ━━━━━━━━━╸── 17.3/21.5MB 654.1KB/s 1:05<6.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 81% ━━━━━━━━━╸── 17.4/21.5MB 673.9KB/s 1:05<6.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 81% ━━━━━━━━━╸── 17.5/21.5MB 680.2KB/s 1:05<6.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 82% ━━━━━━━━━╸── 17.6/21.5MB 1000.7KB/s 1:05<4.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 82% ━━━━━━━━━╸── 17.7/21.5MB 704.3KB/s 1:05<5.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 82% ━━━━━━━━━╸── 17.8/21.5MB 634.3KB/s 1:05<6.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 83% ━━━━━━━━━╸── 17.8/21.5MB 550.4KB/s 1:05<6.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 83% ━━━━━━━━━╸── 17.8/21.5MB 443.7KB/s 1:06<8.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 83% ━━━━━━━━━╸── 17.9/21.5MB 357.7KB/s 1:06<10.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 83% ━━━━━━━━━╸── 17.9/21.5MB 363.7KB/s 1:06<10.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 83% ━━━━━━━━━━── 18.0/21.5MB 396.7KB/s 1:06<9.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 84% ━━━━━━━━━━── 18.1/21.5MB 462.9KB/s 1:06<7.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 84% ━━━━━━━━━━── 18.1/21.5MB 428.0KB/s 1:06<8.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 84% ━━━━━━━━━━── 18.1/21.5MB 429.1KB/s 1:06<8.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 84% ━━━━━━━━━━── 18.2/21.5MB 406.8KB/s 1:07<8.4s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 85% ━━━━━━━━━━── 18.3/21.5MB 410.5KB/s 1:07<8.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 85% ━━━━━━━━━━── 18.3/21.5MB 413.5KB/s 1:07<7.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 85% ━━━━━━━━━━── 18.4/21.5MB 389.5KB/s 1:07<8.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 86% ━━━━━━━━━━── 18.5/21.5MB 505.3KB/s 1:07<6.2s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 86% ━━━━━━━━━━── 18.5/21.5MB 491.5KB/s 1:07<6.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 86% ━━━━━━━━━━── 18.6/21.5MB 395.6KB/s 1:08<7.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 86% ━━━━━━━━━━── 18.6/21.5MB 346.9KB/s 1:08<8.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 87% ━━━━━━━━━━── 18.7/21.5MB 330.3KB/s 1:08<9.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 87% ━━━━━━━━━━── 18.7/21.5MB 368.4KB/s 1:08<7.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 87% ━━━━━━━━━━── 18.8/21.5MB 383.4KB/s 1:08<7.4s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 87% ━━━━━━━━━━── 18.8/21.5MB 439.7KB/s 1:08<6.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 88% ━━━━━━━━━━╸─ 18.9/21.5MB 383.0KB/s 1:08<7.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 88% ━━━━━━━━━━╸─ 18.9/21.5MB 330.8KB/s 1:09<8.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 88% ━━━━━━━━━━╸─ 18.9/21.5MB 280.8KB/s 1:09<9.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 88% ━━━━━━━━━━╸─ 19.0/21.5MB 246.7KB/s 1:09<10.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 88% ━━━━━━━━━━╸─ 19.0/21.5MB 227.2KB/s 1:09<11.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 88% ━━━━━━━━━━╸─ 19.0/21.5MB 212.0KB/s 1:09<12.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 88% ━━━━━━━━━━╸─ 19.0/21.5MB 224.1KB/s 1:09<11.4s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 89% ━━━━━━━━━━╸─ 19.1/21.5MB 251.6KB/s 1:09<10.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 89% ━━━━━━━━━━╸─ 19.1/21.5MB 210.7KB/s 1:10<11.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 89% ━━━━━━━━━━╸─ 19.1/21.5MB 191.6KB/s 1:10<12.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 89% ━━━━━━━━━━╸─ 19.2/21.5MB 172.5KB/s 1:10<14.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 89% ━━━━━━━━━━╸─ 19.2/21.5MB 197.9KB/s 1:10<12.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 89% ━━━━━━━━━━╸─ 19.2/21.5MB 177.1KB/s 1:10<13.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 89% ━━━━━━━━━━╸─ 19.3/21.5MB 198.3KB/s 1:11<11.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 90% ━━━━━━━━━━╸─ 19.3/21.5MB 213.4KB/s 1:11<10.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 90% ━━━━━━━━━━╸─ 19.3/21.5MB 189.0KB/s 1:11<11.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 90% ━━━━━━━━━━╸─ 19.4/21.5MB 211.0KB/s 1:11<10.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 90% ━━━━━━━━━━╸─ 19.4/21.5MB 221.9KB/s 1:11<9.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 90% ━━━━━━━━━━╸─ 19.5/21.5MB 195.3KB/s 1:11<11.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 90% ━━━━━━━━━━╸─ 19.5/21.5MB 215.0KB/s 1:12<9.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 91% ━━━━━━━━━━╸─ 19.5/21.5MB 224.3KB/s 1:12<9.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 91% ━━━━━━━━━━╸─ 19.6/21.5MB 197.0KB/s 1:12<10.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 91% ━━━━━━━━━━╸─ 19.6/21.5MB 335.6KB/s 1:12<5.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 92% ━━━━━━━━━━╸─ 19.7/21.5MB 1011.1KB/s 1:12<1.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 92% ━━━━━━━━━━━─ 19.8/21.5MB 487.5KB/s 1:12<3.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 92% ━━━━━━━━━━━─ 19.9/21.5MB 582.6KB/s 1:12<2.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 93% ━━━━━━━━━━━─ 20.0/21.5MB 1.2MB/s 1:12<1.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 93% ━━━━━━━━━━━─ 20.1/21.5MB 692.1KB/s 1:13<2.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 94% ━━━━━━━━━━━─ 20.2/21.5MB 734.9KB/s 1:13<1.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 94% ━━━━━━━━━━━─ 20.2/21.5MB 578.2KB/s 1:13<2.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 94% ━━━━━━━━━━━─ 20.3/21.5MB 623.2KB/s 1:13<2.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 95% ━━━━━━━━━━━─ 20.4/21.5MB 574.2KB/s 1:13<2.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 95% ━━━━━━━━━━━─ 20.4/21.5MB 444.1KB/s 1:13<2.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 95% ━━━━━━━━━━━─ 20.5/21.5MB 351.8KB/s 1:13<3.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 95% ━━━━━━━━━━━─ 20.5/21.5MB 289.3KB/s 1:14<3.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 95% ━━━━━━━━━━━─ 20.5/21.5MB 279.6KB/s 1:14<3.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 95% ━━━━━━━━━━━─ 20.6/21.5MB 323.4KB/s 1:14<3.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 96% ━━━━━━━━━━━─ 20.6/21.5MB 292.1KB/s 1:14<3.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 96% ━━━━━━━━━━━╸ 20.7/21.5MB 347.7KB/s 1:14<2.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 96% ━━━━━━━━━━━╸ 20.7/21.5MB 375.5KB/s 1:14<2.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 96% ━━━━━━━━━━━╸ 20.8/21.5MB 451.2KB/s 1:14<1.8s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 97% ━━━━━━━━━━━╸ 20.8/21.5MB 510.1KB/s 1:14<1.4s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 97% ━━━━━━━━━━━╸ 20.9/21.5MB 527.2KB/s 1:15<1.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 97% ━━━━━━━━━━━╸ 21.0/21.5MB 579.4KB/s 1:15<1.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 98% ━━━━━━━━━━━╸ 21.0/21.5MB 553.0KB/s 1:15<0.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 98% ━━━━━━━━━━━╸ 21.1/21.5MB 480.8KB/s 1:15<1.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 98% ━━━━━━━━━━━╸ 21.1/21.5MB 392.7KB/s 1:15<1.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 98% ━━━━━━━━━━━╸ 21.1/21.5MB 332.0KB/s 1:15<1.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 98% ━━━━━━━━━━━╸ 21.2/21.5MB 293.2KB/s 1:15<1.4s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 98% ━━━━━━━━━━━╸ 21.2/21.5MB 318.1KB/s 1:15<1.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 99% ━━━━━━━━━━━╸ 21.2/21.5MB 341.6KB/s 1:16<0.9s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 99% ━━━━━━━━━━━╸ 21.3/21.5MB 359.5KB/s 1:16<0.7s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 99% ━━━━━━━━━━━╸ 21.3/21.5MB 349.2KB/s 1:16<0.6s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 99% ━━━━━━━━━━━╸ 21.4/21.5MB 328.2KB/s 1:16<0.5s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 100% ━━━━━━━━━━━╸ 21.5/21.5MB 344.4KB/s 1:16<0.3s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 100% ━━━━━━━━━━━╸ 21.5/21.5MB 379.7KB/s 1:16<0.1s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 100% ━━━━━━━━━━━╸ 21.5/21.5MB 324.7KB/s 1:16<0.0s[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 100% ━━━━━━━━━━━━ 21.5MB 288.7KB/s 1:16[KDownloading https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt to 'yolov8s.pt': 100% ━━━━━━━━━━━━ 21.5MB 288.7KB/s 1:16
+YOLOv8s summary (fused): 72 layers, 11,156,544 parameters, 0 gradients, 28.6 GFLOPs
+[2025-11-21 22:31:32] ==========================================
+[2025-11-21 22:31:32] Auto-start script triggered
+[2025-11-21 22:31:32] ✓ Connected to WiFi: M7PRO
+[2025-11-21 22:31:37] Checking internet connection...
+[2025-11-21 22:31:37] ✓ Internet connection verified
+[2025-11-21 22:31:37] Starting stream.py...
+[2025-11-21 22:31:37] Stopping existing stream (PID: 58098)
+[1:22:47.669045369] [60630] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:330 [0mlibcamera v0.5.2+99-bfd68f78
+[1:22:47.677761430] [60659] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:720 [0mlibpisp version 1.3.0
+[1:22:47.678470528] [60659] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:499 [0mNo static properties available for 'imx708_noir'
+[1:22:47.678480583] [60659] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:501 [0mPlease consider updating the camera sensor properties database
+[1:22:47.680217799] [60659] [1;32m INFO [1;37mIPAProxy [1;34mipa_proxy.cpp:180 [0mUsing tuning file /usr/share/libcamera/ipa/rpi/pisp/imx708_noir.json
+[1:22:47.686723715] [60659] [1;33m WARN [1;37mCameraSensor [1;34mcamera_sensor_legacy.cpp:501 [0;32m'imx708_noir': [0mNo sensor delays found in static properties. Assuming unverified defaults.
+[1:22:47.687118847] [60659] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:220 [0mAdding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a' for pipeline handler rpi/pisp
+[1:22:47.687129829] [60659] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1179 [0mRegistered camera /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a to CFE device /dev/media2 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[1:22:47.690142202] [60630] [1;32m INFO [1;37mCamera [1;34mcamera.cpp:1215 [0mconfiguring streams: (0) 640x480-RGB888/SMPTE170M/Rec709/None/Full (1) 1536x864-BGGR_PISP_COMP1/RAW
+[1:22:47.690241610] [60659] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1483 [0mSensor: /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a - Selected sensor format: 1536x864-SBGGR10_1X10/RAW - Selected CFE format: 1536x864-PC1B/RAW
+[2025-11-21 22:31:41] ✓ Stream started (PID: 60630)
+
+============================================================
+📋 AVAILABLE MODELS:
+============================================================
+
+⚪ Model 1: TorchScript Model
+   Description: Optimized TorchScript model (fastest)
+   Path: /home/yohan/rat_detection/best.torchscript [✓]
+   Confidence: Day=0.6, Night=0.4
+   Image Size: 320
+
+⚪ Model 2: PyTorch Model
+   Description: Standard PyTorch model (balanced)
+   Path: /home/yohan/rat_detection/best.pt [✗ NOT FOUND]
+   Confidence: Day=0.5, Night=0.3
+   Image Size: 416
+
+⚪ Model 3: ONNX Model
+   Description: ONNX optimized model
+   Path: /home/yohan/rat_detection/best.onnx [✗ NOT FOUND]
+   Confidence: Day=0.5, Night=0.3
+   Image Size: 320
+
+⚪ Model 4: YOLOv8n (Nano)
+   Description: Ultra-fast YOLOv8 nano (general detection)
+   Path: yolov8n.pt [✓]
+   Confidence: Day=0.25, Night=0.2
+   Image Size: 320
+
+✅ ACTIVE Model 5: YOLOv8s (Small)
+   Description: Faster YOLOv8 small (general detection)
+   Path: yolov8s.pt [✓]
+   Confidence: Day=0.25, Night=0.2
+   Image Size: 416
+
+============================================================
+💡 To change model, edit 'active_model_id' in:
+   /home/yohan/rat_detection/model_config.json
+============================================================
+
+🎯 Selected Model: YOLOv8s (Small)
+📁 Model Path: yolov8s.pt
+🔁 Flip mode: v
+📷 Initializing camera...
+✓ Camera initialized
+🤖 Loading YOLO model: YOLOv8s (Small)...
+YOLOv8s summary (fused): 72 layers, 11,156,544 parameters, 0 gradients, 28.6 GFLOPs
+[2025-11-21 22:38:53] ==========================================
+[2025-11-21 22:38:53] Auto-start script triggered
+[2025-11-21 22:38:53] ✓ Connected to WiFi: M7PRO
+[2025-11-21 22:38:58] Checking internet connection...
+[2025-11-21 22:38:58] ✓ Internet connection verified
+[2025-11-21 22:38:58] ℹ Stream already running
+[2025-11-21 22:44:54] ==========================================
+[2025-11-21 22:44:54] Auto-start script triggered
+[2025-11-21 22:44:54] ✓ Connected to WiFi: M7PRO
+[2025-11-21 22:44:59] Checking internet connection...
+[2025-11-21 22:44:59] ✓ Internet connection verified
+[2025-11-21 22:44:59] Starting stream.py...
+[2025-11-21 22:44:59] Stopping existing stream (PID: 60630)
+[1:36:10.427141473] [70205] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:330 [0mlibcamera v0.5.2+99-bfd68f78
+[1:36:10.435961601] [70229] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:720 [0mlibpisp version 1.3.0
+[1:36:10.436680016] [70229] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:499 [0mNo static properties available for 'imx708_noir'
+[1:36:10.436691442] [70229] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:501 [0mPlease consider updating the camera sensor properties database
+[1:36:10.438409701] [70229] [1;32m INFO [1;37mIPAProxy [1;34mipa_proxy.cpp:180 [0mUsing tuning file /usr/share/libcamera/ipa/rpi/pisp/imx708_noir.json
+[1:36:10.445136308] [70229] [1;33m WARN [1;37mCameraSensor [1;34mcamera_sensor_legacy.cpp:501 [0;32m'imx708_noir': [0mNo sensor delays found in static properties. Assuming unverified defaults.
+[1:36:10.445588553] [70229] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:220 [0mAdding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a' for pipeline handler rpi/pisp
+[1:36:10.445601035] [70229] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1179 [0mRegistered camera /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a to CFE device /dev/media2 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[1:36:10.449123756] [70205] [1;32m INFO [1;37mCamera [1;34mcamera.cpp:1215 [0mconfiguring streams: (0) 640x480-RGB888/SMPTE170M/Rec709/None/Full (1) 1536x864-BGGR_PISP_COMP1/RAW
+[1:36:10.449268332] [70229] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1483 [0mSensor: /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a - Selected sensor format: 1536x864-SBGGR10_1X10/RAW - Selected CFE format: 1536x864-PC1B/RAW
+[2025-11-21 22:45:04] ✓ Stream started (PID: 70205)
+
+============================================================
+📋 AVAILABLE MODELS:
+============================================================
+
+⚪ Model 1: TorchScript Model
+   Description: Optimized TorchScript model (fastest)
+   Path: /home/yohan/rat_detection/best.torchscript [✓]
+   Confidence: Day=0.6, Night=0.4
+   Image Size: 320
+
+⚪ Model 2: PyTorch Model
+   Description: Standard PyTorch model (balanced)
+   Path: /home/yohan/rat_detection/best.pt [✗ NOT FOUND]
+   Confidence: Day=0.5, Night=0.3
+   Image Size: 416
+
+⚪ Model 3: ONNX Model
+   Description: ONNX optimized model
+   Path: /home/yohan/rat_detection/best.onnx [✗ NOT FOUND]
+   Confidence: Day=0.5, Night=0.3
+   Image Size: 320
+
+⚪ Model 4: YOLOv8n (Nano)
+   Description: Ultra-fast YOLOv8 nano (general detection)
+   Path: yolov8n.pt [✓]
+   Confidence: Day=0.25, Night=0.2
+   Image Size: 320
+
+✅ ACTIVE Model 5: YOLOv8s (Small)
+   Description: Faster YOLOv8 small (general detection)
+   Path: yolov8s.pt [✓]
+   Confidence: Day=0.25, Night=0.2
+   Image Size: 416
+
+============================================================
+💡 To change model, edit 'active_model_id' in:
+   /home/yohan/rat_detection/model_config.json
+============================================================
+
+🎯 Selected Model: YOLOv8s (Small)
+📁 Model Path: yolov8s.pt
+🔁 Flip mode: both
+📷 Initializing camera...
+✓ Camera initialized
+🤖 Loading YOLO model: YOLOv8s (Small)...
+YOLOv8s summary (fused): 72 layers, 11,156,544 parameters, 0 gradients, 28.6 GFLOPs
+[2025-11-21 23:04:35] ==========================================
+[2025-11-21 23:04:35] Auto-start script triggered
+[2025-11-21 23:04:35] ✓ Connected to WiFi: M7PRO
+[2025-11-21 23:04:40] Checking internet connection...
+[2025-11-21 23:04:40] ✓ Internet connection verified
+[2025-11-21 23:04:40] ℹ Stream already running
+[2025-11-21 23:48:45] ==========================================
+[2025-11-21 23:48:45] Auto-start script triggered
+[2025-11-21 23:48:45] ✓ Connected to WiFi: M7PRO
+[2025-11-21 23:48:50] Checking internet connection...
+[2025-11-21 23:48:52] Waiting for internet... (attempt 1/10)
+[2025-11-21 23:48:55] ✓ Internet connection verified
+[2025-11-21 23:48:56] ℹ Stream already running
+[2025-11-22 00:24:45] ==========================================
+[2025-11-22 00:24:45] Auto-start script triggered
+[2025-11-22 00:24:45] ✓ Connected to WiFi: M7PRO
+[2025-11-22 00:24:50] Checking internet connection...
+[2025-11-22 00:24:50] ✓ Internet connection verified
+[2025-11-22 00:24:50] Starting stream.py...
+[2025-11-22 00:24:52] ✓ Stream started (PID: 1742)
+[0:00:22.165147003] [1742] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:330 [0mlibcamera v0.5.2+99-bfd68f78
+[0:00:22.173764151] [1751] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:720 [0mlibpisp version 1.3.0
+[0:00:22.174472151] [1751] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:499 [0mNo static properties available for 'imx708_noir'
+[0:00:22.174481855] [1751] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:501 [0mPlease consider updating the camera sensor properties database
+[0:00:22.176202651] [1751] [1;32m INFO [1;37mIPAProxy [1;34mipa_proxy.cpp:180 [0mUsing tuning file /usr/share/libcamera/ipa/rpi/pisp/imx708_noir.json
+[0:00:22.182639892] [1751] [1;33m WARN [1;37mCameraSensor [1;34mcamera_sensor_legacy.cpp:501 [0;32m'imx708_noir': [0mNo sensor delays found in static properties. Assuming unverified defaults.
+[0:00:22.183029614] [1751] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:220 [0mAdding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a' for pipeline handler rpi/pisp
+[0:00:22.183039577] [1751] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1179 [0mRegistered camera /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a to CFE device /dev/media1 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[0:00:22.185986947] [1742] [1;32m INFO [1;37mCamera [1;34mcamera.cpp:1215 [0mconfiguring streams: (0) 640x480-RGB888/SMPTE170M/Rec709/None/Full (1) 1536x864-BGGR_PISP_COMP1/RAW
+[0:00:22.186083540] [1751] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1483 [0mSensor: /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a - Selected sensor format: 1536x864-SBGGR10_1X10/RAW - Selected CFE format: 1536x864-PC1B/RAW
+
+============================================================
+📋 AVAILABLE MODELS:
+============================================================
+
+⚪ Model 1: TorchScript Model
+   Description: Optimized TorchScript model (fastest)
+   Path: /home/yohan/rat_detection/best.torchscript [✓]
+   Confidence: Day=0.6, Night=0.4
+   Image Size: 320
+
+⚪ Model 2: PyTorch Model
+   Description: Standard PyTorch model (balanced)
+   Path: /home/yohan/rat_detection/best.pt [✗ NOT FOUND]
+   Confidence: Day=0.5, Night=0.3
+   Image Size: 416
+
+⚪ Model 3: ONNX Model
+   Description: ONNX optimized model
+   Path: /home/yohan/rat_detection/best.onnx [✗ NOT FOUND]
+   Confidence: Day=0.5, Night=0.3
+   Image Size: 320
+
+⚪ Model 4: YOLOv8n (Nano)
+   Description: Ultra-fast YOLOv8 nano (general detection)
+   Path: yolov8n.pt [✓]
+   Confidence: Day=0.25, Night=0.2
+   Image Size: 320
+
+✅ ACTIVE Model 5: YOLOv8s (Small)
+   Description: Faster YOLOv8 small (general detection)
+   Path: yolov8s.pt [✓]
+   Confidence: Day=0.25, Night=0.2
+   Image Size: 416
+
+============================================================
+💡 To change model, edit 'active_model_id' in:
+   /home/yohan/rat_detection/model_config.json
+============================================================
+
+🎯 Selected Model: YOLOv8s (Small)
+📁 Model Path: yolov8s.pt
+🔁 Flip mode: both
+📷 Initializing camera...
+✓ Camera initialized
+🤖 Loading YOLO model: YOLOv8s (Small)...
+YOLOv8s summary (fused): 72 layers, 11,156,544 parameters, 0 gradients, 28.6 GFLOPs
+[2025-11-23 20:43:37] ==========================================
+[2025-11-23 20:43:37] Auto-start script triggered
+[2025-11-23 20:43:37] ✓ Connected to WiFi: M7PRO
+[2025-11-23 20:43:42] Checking internet connection...
+[2025-11-23 20:43:42] ✓ Internet connection verified
+[2025-11-23 20:43:42] ℹ Stream already running
+[2025-11-23 20:45:57] ==========================================
+[2025-11-23 20:45:57] Auto-start script triggered
+[2025-11-23 20:45:57] ✓ Connected to WiFi: M7PRO
+[2025-11-23 20:46:02] Checking internet connection...
+[2025-11-23 20:46:02] ✓ Internet connection verified
+[2025-11-23 20:46:02] ℹ Stream already running
+[2025-11-23 20:51:57] ==========================================
+[2025-11-23 20:51:57] Auto-start script triggered
+[2025-11-23 20:51:57] ✓ Connected to WiFi: M7PRO
+[2025-11-23 20:52:02] Checking internet connection...
+[2025-11-23 20:52:02] ✓ Internet connection verified
+[2025-11-23 20:52:02] ℹ Stream already running
+[2025-11-23 21:03:31] ==========================================
+[2025-11-23 21:03:31] Auto-start script triggered
+[2025-11-23 21:03:31] ✓ Connected to WiFi: M7PRO
+[2025-11-23 21:03:36] Checking internet connection...
+[2025-11-23 21:03:38] Waiting for internet... (attempt 1/10)
+[2025-11-23 21:03:41] ✓ Internet connection verified
+[2025-11-23 21:03:41] ℹ Stream already running
+[2025-11-23 21:04:22] ==========================================
+[2025-11-23 21:04:22] Auto-start script triggered
+[2025-11-23 21:04:22] ✓ Connected to WiFi: M7PRO
+[2025-11-23 21:04:27] Checking internet connection...
+[2025-11-23 21:04:27] ✓ Internet connection verified
+[2025-11-23 21:04:27] ℹ Stream already running
+[2025-11-23 21:12:37] ==========================================
+[2025-11-23 21:12:37] Auto-start script triggered
+[2025-11-23 21:12:37] ✓ Connected to WiFi: M7PRO
+[2025-11-23 21:12:42] Checking internet connection...
+[2025-11-23 21:12:42] ✓ Internet connection verified
+[2025-11-23 21:12:42] ℹ Stream already running
+[2025-11-23 21:12:43] ==========================================
+[2025-11-23 21:12:43] Auto-start script triggered
+[2025-11-23 21:12:43] ✓ Connected to WiFi: M7PRO
+[2025-11-23 21:12:48] Checking internet connection...
+[2025-11-23 21:12:48] ✓ Internet connection verified
+[2025-11-23 21:12:48] ℹ Stream already running
+[2025-11-23 21:13:01] ==========================================
+[2025-11-23 21:13:01] Auto-start script triggered
+[2025-11-23 21:13:01] ✓ Connected to WiFi: M7PRO
+[2025-11-23 21:13:03] ==========================================
+[2025-11-23 21:13:03] Auto-start script triggered
+[2025-11-23 21:13:03] ✓ Connected to WiFi: M7PRO
+[2025-11-23 21:13:08] Checking internet connection...
+[2025-11-23 21:13:08] ✓ Internet connection verified
+[2025-11-23 21:13:08] ℹ Stream already running
+[2025-11-23 21:20:25] ==========================================
+[2025-11-23 21:20:25] Auto-start script triggered
+[2025-11-23 21:20:25] ✓ Connected to WiFi: M7PRO
+[2025-11-23 21:20:30] Checking internet connection...
+[2025-11-23 21:20:30] ✓ Internet connection verified
+[2025-11-23 21:20:30] ℹ Stream already running
+[2025-11-23 21:22:31] ==========================================
+[2025-11-23 21:22:31] Auto-start script triggered
+[2025-11-23 21:22:31] ✓ Connected to WiFi: M7PRO
+[2025-11-23 21:22:36] Checking internet connection...
+[2025-11-23 21:22:36] ✓ Internet connection verified
+[2025-11-23 21:22:36] ℹ Stream already running
+[2025-11-23 21:24:02] ==========================================
+[2025-11-23 21:24:02] Auto-start script triggered
+[2025-11-23 21:24:02] ✓ Connected to WiFi: M7PRO
+[2025-11-23 21:24:07] Checking internet connection...
+[2025-11-23 21:24:08] ✓ Internet connection verified
+[2025-11-23 21:24:08] ℹ Stream already running
+[2025-11-23 21:24:20] ==========================================
+[2025-11-23 21:24:20] Auto-start script triggered
+[2025-11-23 21:24:20] ✓ Connected to WiFi: M7PRO
+[2025-11-23 21:24:25] Checking internet connection...
+[2025-11-23 21:24:25] ✓ Internet connection verified
+[2025-11-23 21:24:25] ℹ Stream already running
+[2025-11-23 21:24:35] ==========================================
+[2025-11-23 21:24:35] Auto-start script triggered
+[2025-11-23 21:24:35] ✓ Connected to WiFi: M7PRO
+[2025-11-23 21:24:40] Checking internet connection...
+[2025-11-23 21:24:40] ✓ Internet connection verified
+[2025-11-23 21:24:40] ℹ Stream already running
+[2025-11-23 21:26:48] ==========================================
+[2025-11-23 21:26:48] Auto-start script triggered
+[2025-11-23 21:26:48] ✓ Connected to WiFi: M7PRO
+[2025-11-23 21:26:53] Checking internet connection...
+[2025-11-23 21:26:53] ✓ Internet connection verified
+[2025-11-23 21:26:53] ℹ Stream already running
+[2025-11-23 21:27:10] ==========================================
+[2025-11-23 21:27:10] Auto-start script triggered
+[2025-11-23 21:27:10] ✓ Connected to WiFi: M7PRO
+[2025-11-23 21:27:15] Checking internet connection...
+[2025-11-23 21:27:15] ✓ Internet connection verified
+[2025-11-23 21:27:15] ℹ Stream already running
+[2025-11-23 21:27:28] ==========================================
+[2025-11-23 21:27:28] Auto-start script triggered
+[2025-11-23 21:27:28] ✓ Connected to WiFi: M7PRO
+[2025-11-23 21:27:32] ==========================================
+[2025-11-23 21:27:32] Auto-start script triggered
+[2025-11-23 21:27:32] ✓ Connected to WiFi: M7PRO
+[2025-11-23 21:27:37] Checking internet connection...
+[2025-11-23 21:27:37] ✓ Internet connection verified
+[2025-11-23 21:27:37] ℹ Stream already running
+[2025-11-23 21:42:35] ==========================================
+[2025-11-23 21:42:35] Auto-start script triggered
+[2025-11-23 21:42:35] ✓ Connected to WiFi: M7PRO
+[2025-11-23 21:42:40] Checking internet connection...
+[2025-11-23 21:42:40] ✓ Internet connection verified
+[2025-11-23 21:42:40] ℹ Stream already running
+[2025-11-23 21:53:58] ==========================================
+[2025-11-23 21:53:58] Auto-start script triggered (force_restart=force)
+[2025-11-23 21:53:58] ✓ Connected to WiFi: M7PRO
+[2025-11-23 21:54:03] Checking internet connection...
+[2025-11-23 21:54:04] ✓ Internet connection verified
+[2025-11-23 21:54:04] 🔄 Force restart requested - restarting stream...
+[2025-11-23 21:54:04] 🚀 Starting stream.py...
+[2025-11-23 21:54:04] ⚠ Stopping existing stream processes...
+[2025-11-23 21:54:04]   Killing PID from file: 1742
+[2025-11-23 21:54:04] ✓ All stream processes terminated
+[1:43:41.791490192] [7949] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:330 [0mlibcamera v0.5.2+99-bfd68f78
+[1:43:41.800194900] [7957] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:720 [0mlibpisp version 1.3.0
+[1:43:41.800899396] [7957] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:499 [0mNo static properties available for 'imx708_noir'
+[1:43:41.800909414] [7957] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:501 [0mPlease consider updating the camera sensor properties database
+[1:43:41.802644071] [7957] [1;32m INFO [1;37mIPAProxy [1;34mipa_proxy.cpp:180 [0mUsing tuning file /usr/share/libcamera/ipa/rpi/pisp/imx708_noir.json
+[1:43:41.809093218] [7957] [1;33m WARN [1;37mCameraSensor [1;34mcamera_sensor_legacy.cpp:501 [0;32m'imx708_noir': [0mNo sensor delays found in static properties. Assuming unverified defaults.
+[1:43:41.809485901] [7957] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:220 [0mAdding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a' for pipeline handler rpi/pisp
+[1:43:41.809495289] [7957] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1179 [0mRegistered camera /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a to CFE device /dev/media1 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[1:43:41.812449550] [7949] [1;32m INFO [1;37mCamera [1;34mcamera.cpp:1215 [0mconfiguring streams: (0) 640x480-RGB888/SMPTE170M/Rec709/None/Full (1) 1536x864-BGGR_PISP_COMP1/RAW
+[1:43:41.812550438] [7957] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1483 [0mSensor: /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a - Selected sensor format: 1536x864-SBGGR10_1X10/RAW - Selected CFE format: 1536x864-PC1B/RAW
+📷 Initializing camera...
+✓ Camera initialized
+📋 Starting with model id: 1 name: TorchScript Model
+🔄 Loading model from /home/yohan/rat_detection/best.torchscript ...
+WARNING ⚠️ Unable to automatically guess model task, assuming 'task=detect'. Explicitly define task for your model, i.e. 'task=detect', 'segment', 'classify','pose' or 'obb'.
+[2025-11-23 21:54:07] ✓ Stream started successfully (PID: 7949)
+[2025-11-23 21:54:09] ✓ Stream verified running
+[2025-11-23 21:54:09] ==========================================
+[2025-11-23 21:54:42] ==========================================
+[2025-11-23 21:54:42] Auto-start script triggered (force_restart=force)
+[2025-11-23 21:54:42] ✓ Connected to WiFi: M7PRO
+[2025-11-23 21:54:47] Checking internet connection...
+[2025-11-23 21:54:47] ✓ Internet connection verified
+[2025-11-23 21:54:47] 🔄 Force restart requested - restarting stream...
+[2025-11-23 21:54:47] 🚀 Starting stream.py...
+[2025-11-23 21:54:47] ⚠ Stopping existing stream processes...
+[2025-11-23 21:54:47]   Killing PID from file: 7949
+[2025-11-23 21:54:47] ✓ All stream processes terminated
+[1:44:25.367010106] [8101] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:330 [0mlibcamera v0.5.2+99-bfd68f78
+[1:44:25.375712120] [8104] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:720 [0mlibpisp version 1.3.0
+[1:44:25.376421561] [8104] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:499 [0mNo static properties available for 'imx708_noir'
+[1:44:25.376433024] [8104] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:501 [0mPlease consider updating the camera sensor properties database
+[1:44:25.378159942] [8104] [1;32m INFO [1;37mIPAProxy [1;34mipa_proxy.cpp:180 [0mUsing tuning file /usr/share/libcamera/ipa/rpi/pisp/imx708_noir.json
+[1:44:25.384650059] [8104] [1;33m WARN [1;37mCameraSensor [1;34mcamera_sensor_legacy.cpp:501 [0;32m'imx708_noir': [0mNo sensor delays found in static properties. Assuming unverified defaults.
+[1:44:25.385050354] [8104] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:220 [0mAdding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a' for pipeline handler rpi/pisp
+[1:44:25.385060335] [8104] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1179 [0mRegistered camera /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a to CFE device /dev/media1 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[1:44:25.388023729] [8101] [1;32m INFO [1;37mCamera [1;34mcamera.cpp:1215 [0mconfiguring streams: (0) 640x480-RGB888/SMPTE170M/Rec709/None/Full (1) 1536x864-BGGR_PISP_COMP1/RAW
+[1:44:25.388120469] [8104] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1483 [0mSensor: /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a - Selected sensor format: 1536x864-SBGGR10_1X10/RAW - Selected CFE format: 1536x864-PC1B/RAW
+[2025-11-23 21:54:50] ✓ Stream started successfully (PID: 8101)
+📷 Initializing camera...
+✓ Camera initialized
+📋 Starting with model id: 2 name: PyTorch Model
+🔄 Loading model from /home/yohan/rat_detection/best.pt ...
+❌ Initial model load failed: [Errno 2] No such file or directory: '/home/yohan/rat_detection/best.pt'
+[2025-11-23 21:54:52] ✓ Stream verified running
+[2025-11-23 21:54:52] ==========================================
+[2025-11-23 21:56:09] ==========================================
+[2025-11-23 21:56:09] Auto-start script triggered (force_restart=no)
+[2025-11-23 21:56:09] ✓ Connected to WiFi: M7PRO
+[2025-11-23 21:56:14] Checking internet connection...
+[2025-11-23 21:56:14] ✓ Internet connection verified
+[2025-11-23 21:56:14] ℹ Stream not running - starting...
+[2025-11-23 21:56:14] 🚀 Starting stream.py...
+[2025-11-23 21:56:14] ⚠ Stopping existing stream processes...
+[2025-11-23 21:56:14]   Killing PID from file: 8101
+[2025-11-23 21:56:14] ✓ All stream processes terminated
+[1:45:52.372345653] [8262] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:330 [0mlibcamera v0.5.2+99-bfd68f78
+[1:45:52.380999038] [8268] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:720 [0mlibpisp version 1.3.0
+[1:45:52.381709814] [8268] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:499 [0mNo static properties available for 'imx708_noir'
+[1:45:52.381717702] [8268] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:501 [0mPlease consider updating the camera sensor properties database
+[1:45:52.383445031] [8268] [1;32m INFO [1;37mIPAProxy [1;34mipa_proxy.cpp:180 [0mUsing tuning file /usr/share/libcamera/ipa/rpi/pisp/imx708_noir.json
+[1:45:52.389928218] [8268] [1;33m WARN [1;37mCameraSensor [1;34mcamera_sensor_legacy.cpp:501 [0;32m'imx708_noir': [0mNo sensor delays found in static properties. Assuming unverified defaults.
+[1:45:52.390326772] [8268] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:220 [0mAdding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a' for pipeline handler rpi/pisp
+[1:45:52.390334069] [8268] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1179 [0mRegistered camera /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a to CFE device /dev/media1 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[1:45:52.393321246] [8262] [1;32m INFO [1;37mCamera [1;34mcamera.cpp:1215 [0mconfiguring streams: (0) 640x480-RGB888/SMPTE170M/Rec709/None/Full (1) 1536x864-BGGR_PISP_COMP1/RAW
+[1:45:52.393420135] [8268] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1483 [0mSensor: /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a - Selected sensor format: 1536x864-SBGGR10_1X10/RAW - Selected CFE format: 1536x864-PC1B/RAW
+[2025-11-23 21:56:17] ✓ Stream started successfully (PID: 8262)
+📷 Initializing camera...
+✓ Camera initialized
+📋 Starting with model id: 2 name: PyTorch Model
+🔄 Loading model from /home/yohan/rat_detection/best.pt ...
+❌ Initial model load failed: [Errno 2] No such file or directory: '/home/yohan/rat_detection/best.pt'
+[2025-11-23 21:56:19] ⚠ Stream started but stopped immediately - check logs
+[2025-11-23 21:56:19] ==========================================
+[2025-11-23 22:02:06] ==========================================
+[2025-11-23 22:02:06] Auto-start script triggered (force_restart=force)
+[2025-11-23 22:02:06] ✓ Connected to WiFi: M7PRO
+[2025-11-23 22:02:11] Checking internet connection...
+[2025-11-23 22:02:11] ✓ Internet connection verified
+[2025-11-23 22:02:11] 🔄 Force restart requested - restarting stream...
+[2025-11-23 22:02:11] 🚀 Starting stream.py...
+[2025-11-23 22:02:11] ⚠ Stopping existing stream processes...
+[2025-11-23 22:02:11]   Killing PID from file: 8262
+[2025-11-23 22:02:11] ✓ All stream processes terminated
+[1:51:49.134072839] [8603] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:330 [0mlibcamera v0.5.2+99-bfd68f78
+[1:51:49.142753884] [8606] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:720 [0mlibpisp version 1.3.0
+[1:51:49.143518701] [8606] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:499 [0mNo static properties available for 'imx708_noir'
+[1:51:49.143534238] [8606] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:501 [0mPlease consider updating the camera sensor properties database
+[1:51:49.145321022] [8606] [1;32m INFO [1;37mIPAProxy [1;34mipa_proxy.cpp:180 [0mUsing tuning file /usr/share/libcamera/ipa/rpi/pisp/imx708_noir.json
+[1:51:49.151843542] [8606] [1;33m WARN [1;37mCameraSensor [1;34mcamera_sensor_legacy.cpp:501 [0;32m'imx708_noir': [0mNo sensor delays found in static properties. Assuming unverified defaults.
+[1:51:49.152259376] [8606] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:220 [0mAdding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a' for pipeline handler rpi/pisp
+[1:51:49.152272395] [8606] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1179 [0mRegistered camera /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a to CFE device /dev/media1 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[1:51:49.155276904] [8603] [1;32m INFO [1;37mCamera [1;34mcamera.cpp:1215 [0mconfiguring streams: (0) 640x480-RGB888/SMPTE170M/Rec709/None/Full (1) 1536x864-BGGR_PISP_COMP1/RAW
+[1:51:49.155366793] [8606] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1483 [0mSensor: /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a - Selected sensor format: 1536x864-SBGGR10_1X10/RAW - Selected CFE format: 1536x864-PC1B/RAW
+📷 Initializing camera...
+✓ Camera initialized
+📋 Starting with model id: 1 name: TorchScript Model
+🔄 Loading model from /home/yohan/rat_detection/best.torchscript ...
+WARNING ⚠️ Unable to automatically guess model task, assuming 'task=detect'. Explicitly define task for your model, i.e. 'task=detect', 'segment', 'classify','pose' or 'obb'.
+[2025-11-23 22:02:14] ✓ Stream started successfully (PID: 8603)
+[2025-11-23 22:02:16] ✓ Stream verified running
+[2025-11-23 22:02:16] ==========================================
+[2025-11-23 22:05:10] ==========================================
+[2025-11-23 22:05:10] Auto-start script triggered (force_restart=force)
+[2025-11-23 22:05:10] ✓ Connected to WiFi: M7PRO
+✓ Loaded model from /home/yohan/rat_detection/best.torchscript
+
+============================================================
+🚀 MULTI-MODEL YOLO STREAM SERVER (hot-reload enabled)
+============================================================
+📍 Address: ws://0.0.0.0:8765
+🎯 Starting Model: TorchScript Model
+📺 Resolution: (640, 480)  FPS: 5  JPEG: 70%
+🔁 Flip mode: both
+============================================================
+🔍 Config change detected: active_model_id -> 2
+🔁 Attempting to hot-load model id=2 path=/home/yohan/rat_detection/yolov8m.pt
+🔄 Loading model from /home/yohan/rat_detection/yolov8m.pt ...
+YOLOv8m summary (fused): 92 layers, 25,886,080 parameters, 0 gradients, 78.9 GFLOPs
+[2025-11-23 22:05:15] Checking internet connection...
+[2025-11-23 22:05:15] ✓ Internet connection verified
+[2025-11-23 22:05:15] 🔄 Force restart requested - restarting stream...
+[2025-11-23 22:05:15] 🚀 Starting stream.py...
+[2025-11-23 22:05:15] ⚠ Stopping existing stream processes...
+[2025-11-23 22:05:15]   Killing PID from file: 8603
+[2025-11-23 22:05:17] ✓ All stream processes terminated
+[1:54:55.298867191] [8831] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:330 [0mlibcamera v0.5.2+99-bfd68f78
+[1:54:55.307551010] [8834] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:720 [0mlibpisp version 1.3.0
+[1:54:55.308264125] [8834] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:499 [0mNo static properties available for 'imx708_noir'
+[1:54:55.308275625] [8834] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:501 [0mPlease consider updating the camera sensor properties database
+[1:54:55.309984522] [8834] [1;32m INFO [1;37mIPAProxy [1;34mipa_proxy.cpp:180 [0mUsing tuning file /usr/share/libcamera/ipa/rpi/pisp/imx708_noir.json
+[1:54:55.316491127] [8834] [1;33m WARN [1;37mCameraSensor [1;34mcamera_sensor_legacy.cpp:501 [0;32m'imx708_noir': [0mNo sensor delays found in static properties. Assuming unverified defaults.
+[1:54:55.316890203] [8834] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:220 [0mAdding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a' for pipeline handler rpi/pisp
+[1:54:55.316900518] [8834] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1179 [0mRegistered camera /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a to CFE device /dev/media1 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[1:54:55.319879329] [8831] [1;32m INFO [1;37mCamera [1;34mcamera.cpp:1215 [0mconfiguring streams: (0) 640x480-RGB888/SMPTE170M/Rec709/None/Full (1) 1536x864-BGGR_PISP_COMP1/RAW
+[1:54:55.319976848] [8834] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1483 [0mSensor: /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a - Selected sensor format: 1536x864-SBGGR10_1X10/RAW - Selected CFE format: 1536x864-PC1B/RAW
+[2025-11-23 22:05:20] ✓ Stream started successfully (PID: 8831)
+📷 Initializing camera...
+✓ Camera initialized
+📋 Starting with model id: 2 name: YOLOv8m (Medium)
+🔄 Loading model from /home/yohan/rat_detection/yolov8m.pt ...
+YOLOv8m summary (fused): 92 layers, 25,886,080 parameters, 0 gradients, 78.9 GFLOPs
+[2025-11-23 22:05:22] ✓ Stream verified running
+[2025-11-23 22:05:22] ==========================================
+[2025-11-23 22:11:12] ==========================================
+[2025-11-23 22:11:12] Auto-start script triggered (force_restart=force)
+[2025-11-23 22:11:12] ✓ Connected to WiFi: M7PRO
+[2025-11-23 22:11:17] Checking internet connection...
+[2025-11-23 22:11:17] ✓ Internet connection verified
+[2025-11-23 22:11:17] 🔄 Force restart requested - restarting stream...
+[2025-11-23 22:11:17] 🚀 Starting stream.py...
+[2025-11-23 22:11:17] ⚠ Stopping existing stream processes...
+[2025-11-23 22:11:17]   Killing PID from file: 8831
+[2025-11-23 22:11:19] ✓ All stream processes terminated
+[2:00:57.270917770] [9194] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:330 [0mlibcamera v0.5.2+99-bfd68f78
+[2:00:57.280167351] [9200] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:720 [0mlibpisp version 1.3.0
+[2:00:57.280887763] [9200] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:499 [0mNo static properties available for 'imx708_noir'
+[2:00:57.280899504] [9200] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:501 [0mPlease consider updating the camera sensor properties database
+[2:00:57.282622553] [9200] [1;32m INFO [1;37mIPAProxy [1;34mipa_proxy.cpp:180 [0mUsing tuning file /usr/share/libcamera/ipa/rpi/pisp/imx708_noir.json
+[2:00:57.289136245] [9200] [1;33m WARN [1;37mCameraSensor [1;34mcamera_sensor_legacy.cpp:501 [0;32m'imx708_noir': [0mNo sensor delays found in static properties. Assuming unverified defaults.
+[2:00:57.289541396] [9200] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:220 [0mAdding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a' for pipeline handler rpi/pisp
+[2:00:57.289552452] [9200] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1179 [0mRegistered camera /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a to CFE device /dev/media1 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[2:00:57.292522731] [9194] [1;32m INFO [1;37mCamera [1;34mcamera.cpp:1215 [0mconfiguring streams: (0) 640x480-RGB888/SMPTE170M/Rec709/None/Full (1) 1536x864-BGGR_PISP_COMP1/RAW
+[2:00:57.292620528] [9200] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1483 [0mSensor: /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a - Selected sensor format: 1536x864-SBGGR10_1X10/RAW - Selected CFE format: 1536x864-PC1B/RAW
+[2025-11-23 22:11:22] ✓ Stream started successfully (PID: 9194)
+📷 Initializing camera...
+✓ Camera initialized
+📋 Starting with model id: 2 name: YOLOv8m (Medium)
+🔄 Loading model from /home/yohan/rat_detection/yolov8m.pt ...
+YOLOv8m summary (fused): 92 layers, 25,886,080 parameters, 0 gradients, 78.9 GFLOPs
+[2025-11-23 22:11:24] ✓ Stream verified running
+[2025-11-23 22:11:24] ==========================================
+[2025-11-23 22:14:24] ==========================================
+[2025-11-23 22:14:24] Auto-start script triggered (force_restart=force)
+[2025-11-23 22:14:24] ✓ Connected to WiFi: M7PRO
+[2025-11-23 22:14:29] Checking internet connection...
+[2025-11-23 22:14:29] ✓ Internet connection verified
+[2025-11-23 22:14:29] 🔄 Force restart requested - restarting stream...
+[2025-11-23 22:14:29] 🚀 Starting stream.py...
+[2025-11-23 22:14:29] ⚠ Stopping existing stream processes...
+[2025-11-23 22:14:29]   Killing PID from file: 9194
+[2025-11-23 22:14:31] ✓ All stream processes terminated
+[2:04:09.095862990] [9442] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:330 [0mlibcamera v0.5.2+99-bfd68f78
+[2:04:09.104519756] [9445] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:720 [0mlibpisp version 1.3.0
+[2:04:09.105225799] [9445] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:499 [0mNo static properties available for 'imx708_noir'
+[2:04:09.105238262] [9445] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:501 [0mPlease consider updating the camera sensor properties database
+[2:04:09.107260465] [9445] [1;32m INFO [1;37mIPAProxy [1;34mipa_proxy.cpp:180 [0mUsing tuning file /usr/share/libcamera/ipa/rpi/pisp/imx708_noir.json
+[2:04:09.113958083] [9445] [1;33m WARN [1;37mCameraSensor [1;34mcamera_sensor_legacy.cpp:501 [0;32m'imx708_noir': [0mNo sensor delays found in static properties. Assuming unverified defaults.
+[2:04:09.114397797] [9445] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:220 [0mAdding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a' for pipeline handler rpi/pisp
+[2:04:09.114414204] [9445] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1179 [0mRegistered camera /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a to CFE device /dev/media1 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[2:04:09.117957398] [9442] [1;32m INFO [1;37mCamera [1;34mcamera.cpp:1215 [0mconfiguring streams: (0) 640x480-RGB888/SMPTE170M/Rec709/None/Full (1) 1536x864-BGGR_PISP_COMP1/RAW
+[2:04:09.118059693] [9445] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1483 [0mSensor: /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a - Selected sensor format: 1536x864-SBGGR10_1X10/RAW - Selected CFE format: 1536x864-PC1B/RAW
+📷 Initializing camera...
+✓ Camera initialized
+📋 Starting with model id: 1 name: TorchScript Model
+🔄 Loading model from /home/yohan/rat_detection/best.torchscript ...
+WARNING ⚠️ Unable to automatically guess model task, assuming 'task=detect'. Explicitly define task for your model, i.e. 'task=detect', 'segment', 'classify','pose' or 'obb'.
+[2025-11-23 22:14:34] ✓ Stream started successfully (PID: 9442)
+[2025-11-23 22:14:36] ✓ Stream verified running
+[2025-11-23 22:14:36] ==========================================
+✓ Loaded model from /home/yohan/rat_detection/best.torchscript
+
+============================================================
+🚀 MULTI-MODEL YOLO STREAM SERVER (hot-reload enabled)
+============================================================
+📍 Address: ws://0.0.0.0:8765
+🎯 Starting Model: TorchScript Model
+📺 Resolution: (640, 480)  FPS: 5  JPEG: 70%
+🔁 Flip mode: both
+============================================================
+📡 Client connected: ('10.229.150.115', 38690)
+Loading /home/yohan/rat_detection/best.torchscript for TorchScript inference...
+[2025-11-23 22:26:19] ==========================================
+[2025-11-23 22:26:19] Auto-start script triggered (force_restart=force)
+[2025-11-23 22:26:19] ✓ Connected to WiFi: M7PRO
+[2025-11-23 22:26:24] Checking internet connection...
+[2025-11-23 22:26:24] ✓ Internet connection verified
+[2025-11-23 22:26:24] 🔄 Force restart requested - restarting stream...
+[2025-11-23 22:26:24] 🚀 Starting stream.py...
+[2025-11-23 22:26:24] ⚠ Stopping existing stream processes...
+[2025-11-23 22:26:24]   Killing PID from file: 9442
+[2025-11-23 22:26:27] ✓ All stream processes terminated
+[2:16:04.603647739] [10090] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:330 [0mlibcamera v0.5.2+99-bfd68f78
+[2:16:04.612385651] [10096] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:720 [0mlibpisp version 1.3.0
+[2:16:04.613128834] [10096] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:499 [0mNo static properties available for 'imx708_noir'
+[2:16:04.613142186] [10096] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:501 [0mPlease consider updating the camera sensor properties database
+[2:16:04.614881980] [10096] [1;32m INFO [1;37mIPAProxy [1;34mipa_proxy.cpp:180 [0mUsing tuning file /usr/share/libcamera/ipa/rpi/pisp/imx708_noir.json
+[2:16:04.621432580] [10096] [1;33m WARN [1;37mCameraSensor [1;34mcamera_sensor_legacy.cpp:501 [0;32m'imx708_noir': [0mNo sensor delays found in static properties. Assuming unverified defaults.
+[2:16:04.621836413] [10096] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:220 [0mAdding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a' for pipeline handler rpi/pisp
+[2:16:04.621850487] [10096] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1179 [0mRegistered camera /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a to CFE device /dev/media1 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[2:16:04.624884815] [10090] [1;32m INFO [1;37mCamera [1;34mcamera.cpp:1215 [0mconfiguring streams: (0) 640x480-RGB888/SMPTE170M/Rec709/None/Full (1) 1536x864-BGGR_PISP_COMP1/RAW
+[2:16:04.624982981] [10096] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1483 [0mSensor: /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a - Selected sensor format: 1536x864-SBGGR10_1X10/RAW - Selected CFE format: 1536x864-PC1B/RAW
+📷 Initializing camera...
+✓ Camera initialized
+📋 Starting with model id: 1 name: TorchScript Model
+🔄 Loading model from /home/yohan/rat_detection/best.torchscript ...
+WARNING ⚠️ Unable to automatically guess model task, assuming 'task=detect'. Explicitly define task for your model, i.e. 'task=detect', 'segment', 'classify','pose' or 'obb'.
+[2025-11-23 22:26:30] ✓ Stream started successfully (PID: 10090)
+[2025-11-23 22:26:32] ✓ Stream verified running
+[2025-11-23 22:26:32] ==========================================
+[2025-11-23 23:40:21] ==========================================
+[2025-11-23 23:40:21] Auto-start script triggered (force_restart=force)
+[2025-11-23 23:40:21] ✓ Connected to WiFi: M7PRO
+✓ Loaded model from /home/yohan/rat_detection/best.torchscript
+
+============================================================
+🚀 MULTI-MODEL YOLO STREAM SERVER (hot-reload enabled)
+============================================================
+📍 Address: ws://0.0.0.0:8765
+🎯 Starting Model: TorchScript Model
+📺 Resolution: (640, 480)  FPS: 5  JPEG: 70%
+🔁 Flip mode: both
+============================================================
+🔍 Config change detected: active_model_id -> 5
+🔁 Attempting to hot-load model id=5 path=/home/yohan/runs/detect/vaxel_rat_detector/weights/best.pt
+🔄 Loading model from /home/yohan/runs/detect/vaxel_rat_detector/weights/best.pt ...
+Model summary (fused): 72 layers, 3,005,843 parameters, 0 gradients, 8.1 GFLOPs
+[2025-11-23 23:40:26] Checking internet connection...
+[2025-11-23 23:40:26] ✓ Internet connection verified
+[2025-11-23 23:40:26] 🔄 Force restart requested - restarting stream...
+[2025-11-23 23:40:26] 🚀 Starting stream.py...
+[2025-11-23 23:40:26] ⚠ Stopping existing stream processes...
+[2025-11-23 23:40:26]   Killing PID from file: 10090
+[2025-11-23 23:40:28] ✓ All stream processes terminated
+[3:30:06.503510896] [13904] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:330 [0mlibcamera v0.5.2+99-bfd68f78
+[3:30:06.512246510] [13909] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:720 [0mlibpisp version 1.3.0
+[3:30:06.512962888] [13909] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:499 [0mNo static properties available for 'imx708_noir'
+[3:30:06.512975907] [13909] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:501 [0mPlease consider updating the camera sensor properties database
+[3:30:06.514704703] [13909] [1;32m INFO [1;37mIPAProxy [1;34mipa_proxy.cpp:180 [0mUsing tuning file /usr/share/libcamera/ipa/rpi/pisp/imx708_noir.json
+[3:30:06.521255293] [13909] [1;33m WARN [1;37mCameraSensor [1;34mcamera_sensor_legacy.cpp:501 [0;32m'imx708_noir': [0mNo sensor delays found in static properties. Assuming unverified defaults.
+[3:30:06.521665335] [13909] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:220 [0mAdding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a' for pipeline handler rpi/pisp
+[3:30:06.521677520] [13909] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1179 [0mRegistered camera /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a to CFE device /dev/media1 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[3:30:06.524700164] [13904] [1;32m INFO [1;37mCamera [1;34mcamera.cpp:1215 [0mconfiguring streams: (0) 640x480-RGB888/SMPTE170M/Rec709/None/Full (1) 1536x864-BGGR_PISP_COMP1/RAW
+[3:30:06.524813388] [13909] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1483 [0mSensor: /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a - Selected sensor format: 1536x864-SBGGR10_1X10/RAW - Selected CFE format: 1536x864-PC1B/RAW
+📷 Initializing camera...
+✓ Camera initialized
+📋 Starting with model id: 5 name: Vaxel Rat Detector (Roboflow)
+🔄 Loading model from /home/yohan/runs/detect/vaxel_rat_detector/weights/best.pt ...
+Model summary (fused): 72 layers, 3,005,843 parameters, 0 gradients, 8.1 GFLOPs
+[2025-11-23 23:40:32] ✓ Stream started successfully (PID: 13904)
+[2025-11-23 23:40:34] ✓ Stream verified running
+[2025-11-23 23:40:34] ==========================================
+[2025-11-24 00:05:13] ==========================================
+[2025-11-24 00:05:13] Auto-start script triggered (force_restart=force)
+[2025-11-24 00:05:13] ✓ Connected to WiFi: M7PRO
+✓ Loaded model from /home/yohan/runs/detect/vaxel_rat_detector/weights/best.pt
+
+============================================================
+🚀 MULTI-MODEL YOLO STREAM SERVER (hot-reload enabled)
+============================================================
+📍 Address: ws://0.0.0.0:8765
+🎯 Starting Model: Vaxel Rat Detector (Roboflow)
+📺 Resolution: (640, 480)  FPS: 5  JPEG: 70%
+🔁 Flip mode: both
+============================================================
+📡 Client connected: ('10.229.150.115', 38840)
+📡 Client connected: ('127.0.0.1', 56802)
+Send error: received 1000 (OK); then sent 1000 (OK)
+🔌 Connection closed: ('127.0.0.1', 56802)
+Send error: no close frame received or sent
+🔌 Connection closed: ('10.229.150.115', 38840)
+📡 Client connected: ('127.0.0.1', 43916)
+Send error: received 1011 (internal error); then sent 1011 (internal error)
+🔌 Connection closed: ('127.0.0.1', 43916)
+📡 Client connected: ('127.0.0.1', 51622)
+Send error: received 1000 (OK); then sent 1000 (OK)
+🔌 Connection closed: ('127.0.0.1', 51622)
+📡 Client connected: ('127.0.0.1', 57440)
+Send error: received 1000 (OK); then sent 1000 (OK)
+🔌 Connection closed: ('127.0.0.1', 57440)
+📡 Client connected: ('10.229.150.115', 38982)
+🔍 Config change detected: active_model_id -> 2
+🔁 Attempting to hot-load model id=2 path=/home/yohan/rat_detection/yolov8m.pt
+🔄 Loading model from /home/yohan/rat_detection/yolov8m.pt ...
+YOLOv8m summary (fused): 92 layers, 25,886,080 parameters, 0 gradients, 78.9 GFLOPs
+[2025-11-24 00:05:18] Checking internet connection...
+[2025-11-24 00:05:18] ✓ Internet connection verified
+[2025-11-24 00:05:18] 🔄 Force restart requested - restarting stream...
+[2025-11-24 00:05:18] 🚀 Starting stream.py...
+[2025-11-24 00:05:18] ⚠ Stopping existing stream processes...
+[2025-11-24 00:05:18]   Killing PID from file: 13904
+[2025-11-24 00:05:20] ✓ All stream processes terminated
+[3:54:58.351991131] [15148] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:330 [0mlibcamera v0.5.2+99-bfd68f78
+[3:54:58.360719619] [15154] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:720 [0mlibpisp version 1.3.0
+[3:54:58.361440382] [15154] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:499 [0mNo static properties available for 'imx708_noir'
+[3:54:58.361453030] [15154] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:501 [0mPlease consider updating the camera sensor properties database
+[3:54:58.363179835] [15154] [1;32m INFO [1;37mIPAProxy [1;34mipa_proxy.cpp:180 [0mUsing tuning file /usr/share/libcamera/ipa/rpi/pisp/imx708_noir.json
+[3:54:58.369679164] [15154] [1;33m WARN [1;37mCameraSensor [1;34mcamera_sensor_legacy.cpp:501 [0;32m'imx708_noir': [0mNo sensor delays found in static properties. Assuming unverified defaults.
+[3:54:58.370087574] [15154] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:220 [0mAdding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a' for pipeline handler rpi/pisp
+[3:54:58.370099703] [15154] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1179 [0mRegistered camera /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a to CFE device /dev/media1 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[3:54:58.373121478] [15148] [1;32m INFO [1;37mCamera [1;34mcamera.cpp:1215 [0mconfiguring streams: (0) 640x480-RGB888/SMPTE170M/Rec709/None/Full (1) 1536x864-BGGR_PISP_COMP1/RAW
+[3:54:58.373221145] [15154] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1483 [0mSensor: /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a - Selected sensor format: 1536x864-SBGGR10_1X10/RAW - Selected CFE format: 1536x864-PC1B/RAW
+[2025-11-24 00:05:23] ✓ Stream started successfully (PID: 15148)
+📷 Initializing camera...
+✓ Camera initialized
+📋 Starting with model id: 2 name: YOLOv8m (Medium)
+🔄 Loading model from /home/yohan/rat_detection/yolov8m.pt ...
+YOLOv8m summary (fused): 92 layers, 25,886,080 parameters, 0 gradients, 78.9 GFLOPs
+[2025-11-24 00:05:25] ✓ Stream verified running
+[2025-11-24 00:05:25] ==========================================
+[2025-11-24 01:23:23] ==========================================
+[2025-11-24 01:23:23] Auto-start script triggered (force_restart=no)
+[2025-11-24 01:23:23] ✓ Connected to WiFi: M7PRO
+[2025-11-24 01:23:28] Checking internet connection...
+[2025-11-24 01:23:28] ✓ Internet connection verified
+[2025-11-24 01:23:28] ℹ Stream not running - starting...
+[2025-11-24 01:23:28] 🚀 Starting stream.py...
+[2025-11-24 01:23:28] ⚠ Stopping existing stream processes...
+[2025-11-24 01:23:28]   Killing PID from file: 15148
+[2025-11-24 01:23:28] ✓ All stream processes terminated
+[5:13:05.876898550] [19687] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:330 [0mlibcamera v0.5.2+99-bfd68f78
+[5:13:05.886068807] [19694] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:720 [0mlibpisp version 1.3.0
+[5:13:05.886795253] [19694] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:499 [0mNo static properties available for 'imx708_noir'
+[5:13:05.886808790] [19694] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:501 [0mPlease consider updating the camera sensor properties database
+[5:13:05.888683052] [19694] [1;32m INFO [1;37mIPAProxy [1;34mipa_proxy.cpp:180 [0mUsing tuning file /usr/share/libcamera/ipa/rpi/pisp/imx708_noir.json
+[5:13:05.895312730] [19694] [1;33m WARN [1;37mCameraSensor [1;34mcamera_sensor_legacy.cpp:501 [0;32m'imx708_noir': [0mNo sensor delays found in static properties. Assuming unverified defaults.
+[5:13:05.895736601] [19694] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:220 [0mAdding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a' for pipeline handler rpi/pisp
+[5:13:05.895749824] [19694] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1179 [0mRegistered camera /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a to CFE device /dev/media1 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[5:13:05.898749384] [19687] [1;32m INFO [1;37mCamera [1;34mcamera.cpp:1215 [0mconfiguring streams: (0) 640x480-RGB888/SMPTE170M/Rec709/None/Full (1) 1536x864-BGGR_PISP_COMP1/RAW
+[5:13:05.898853718] [19694] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1483 [0mSensor: /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a - Selected sensor format: 1536x864-SBGGR10_1X10/RAW - Selected CFE format: 1536x864-PC1B/RAW
+[2025-11-24 01:23:31] ✓ Stream started successfully (PID: 19687)
+📷 Initializing camera...
+✓ Camera initialized
+📋 Starting with model id: 2 name: YOLOv8m (Medium)
+🔄 Loading model from /home/yohan/rat_detection/yolov8m.pt ...
+YOLOv8m summary (fused): 92 layers, 25,886,080 parameters, 0 gradients, 78.9 GFLOPs
+[2025-11-24 01:23:33] ✓ Stream verified running
+[2025-11-24 01:23:33] ==========================================
+[2025-11-24 01:24:23] ==========================================
+[2025-11-24 01:24:23] Auto-start script triggered (force_restart=no)
+[2025-11-24 01:24:23] ✓ Connected to WiFi: GlobeAtHome_B841E_5
+[2025-11-24 01:24:28] Checking internet connection...
+[2025-11-24 01:24:30] Waiting for internet... (attempt 1/10)
+[2025-11-24 01:24:35] Waiting for internet... (attempt 2/10)
+[2025-11-24 01:24:40] Waiting for internet... (attempt 3/10)
+[2025-11-24 01:24:45] Waiting for internet... (attempt 4/10)
+[2025-11-24 01:24:50] Waiting for internet... (attempt 5/10)
+[2025-11-24 01:24:55] Waiting for internet... (attempt 6/10)
+[2025-11-24 01:25:00] Waiting for internet... (attempt 7/10)
+[2025-11-24 01:25:05] Waiting for internet... (attempt 8/10)
+[2025-11-24 01:25:10] Waiting for internet... (attempt 9/10)
+[2025-11-24 01:25:15] Waiting for internet... (attempt 10/10)
+[2025-11-24 01:25:18] ❌ No internet connection after 10 attempts
+[2025-11-24 01:25:18] ==========================================
+[2025-11-24 02:13:04] ==========================================
+[2025-11-24 02:13:04] Auto-start script triggered (force_restart=no)
+[2025-11-24 02:13:04] ✓ Connected to WiFi: GlobeAtHome_B841E_5
+[2025-11-24 02:13:09] Checking internet connection...
+[2025-11-24 02:13:09] ✓ Internet connection verified
+[2025-11-24 02:13:09] ℹ Stream not running - starting...
+[2025-11-24 02:13:09] 🚀 Starting stream.py...
+[2025-11-24 02:13:09] ⚠ Stopping existing stream processes...
+[2025-11-24 02:13:09] ✓ All stream processes terminated
+[2025-11-24 02:13:12] ✓ Stream started successfully (PID: 1769)
+[0:00:21.785642967] [1769] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:330 [0mlibcamera v0.5.2+99-bfd68f78
+[0:00:21.794356245] [1779] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:720 [0mlibpisp version 1.3.0
+[0:00:21.795060893] [1779] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:499 [0mNo static properties available for 'imx708_noir'
+[0:00:21.795071208] [1779] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:501 [0mPlease consider updating the camera sensor properties database
+[0:00:21.796788689] [1779] [1;32m INFO [1;37mIPAProxy [1;34mipa_proxy.cpp:180 [0mUsing tuning file /usr/share/libcamera/ipa/rpi/pisp/imx708_noir.json
+[0:00:21.803282430] [1779] [1;33m WARN [1;37mCameraSensor [1;34mcamera_sensor_legacy.cpp:501 [0;32m'imx708_noir': [0mNo sensor delays found in static properties. Assuming unverified defaults.
+[0:00:21.803690985] [1779] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:220 [0mAdding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a' for pipeline handler rpi/pisp
+[0:00:21.803701504] [1779] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1179 [0mRegistered camera /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a to CFE device /dev/media2 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[0:00:21.806718189] [1769] [1;32m INFO [1;37mCamera [1;34mcamera.cpp:1215 [0mconfiguring streams: (0) 640x480-RGB888/SMPTE170M/Rec709/None/Full (1) 1536x864-BGGR_PISP_COMP1/RAW
+[0:00:21.806819948] [1779] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1483 [0mSensor: /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a - Selected sensor format: 1536x864-SBGGR10_1X10/RAW - Selected CFE format: 1536x864-PC1B/RAW
+[2025-11-24 02:13:14] ✓ Stream verified running
+[2025-11-24 02:13:14] ==========================================
+📷 Initializing camera...
+✓ Camera initialized
+📋 Starting with model id: 2 name: YOLOv8m (Medium)
+🔄 Loading model from /home/yohan/rat_detection/yolov8m.pt ...
+YOLOv8m summary (fused): 92 layers, 25,886,080 parameters, 0 gradients, 78.9 GFLOPs
+[2025-11-24 12:22:40] ==========================================
+[2025-11-24 12:22:40] Auto-start script triggered (force_restart=no)
+[2025-11-24 12:22:40] ✓ Connected to WiFi: M7PRO
+[2025-11-24 12:22:45] Checking internet connection...
+[2025-11-24 12:22:45] ✓ Internet connection verified
+[2025-11-24 12:22:45] ℹ Stream already running - use 'force' parameter to restart
+[2025-11-24 12:22:45] ==========================================
+[2025-11-24 13:02:40] ==========================================
+[2025-11-24 13:02:40] Auto-start script triggered (force_restart=force)
+[2025-11-24 13:02:40] ✓ Connected to WiFi: M7PRO
+[2025-11-24 13:02:45] Checking internet connection...
+[2025-11-24 13:02:45] ✓ Internet connection verified
+[2025-11-24 13:02:45] 🔄 Force restart requested - restarting stream...
+[2025-11-24 13:02:45] 🚀 Starting stream.py...
+[2025-11-24 13:02:45] ⚠ Stopping existing stream processes...
+[2025-11-24 13:02:45]   Killing PID from file: 1769
+[2025-11-24 13:02:45] ✓ All stream processes terminated
+[1:21:10.223921979] [6178] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:330 [0mlibcamera v0.5.2+99-bfd68f78
+[1:21:10.232728313] [6181] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:720 [0mlibpisp version 1.3.0
+[1:21:10.233453342] [6181] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:499 [0mNo static properties available for 'imx708_noir'
+[1:21:10.233464675] [6181] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:501 [0mPlease consider updating the camera sensor properties database
+[1:21:10.235206923] [6181] [1;32m INFO [1;37mIPAProxy [1;34mipa_proxy.cpp:180 [0mUsing tuning file /usr/share/libcamera/ipa/rpi/pisp/imx708_noir.json
+[1:21:10.241874152] [6181] [1;33m WARN [1;37mCameraSensor [1;34mcamera_sensor_legacy.cpp:501 [0;32m'imx708_noir': [0mNo sensor delays found in static properties. Assuming unverified defaults.
+[1:21:10.242280954] [6181] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:220 [0mAdding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a' for pipeline handler rpi/pisp
+[1:21:10.242289806] [6181] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1179 [0mRegistered camera /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a to CFE device /dev/media2 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[1:21:10.245363222] [6178] [1;32m INFO [1;37mCamera [1;34mcamera.cpp:1215 [0mconfiguring streams: (0) 640x480-RGB888/SMPTE170M/Rec709/None/Full (1) 1536x864-BGGR_PISP_COMP1/RAW
+[1:21:10.245464649] [6181] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1483 [0mSensor: /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a - Selected sensor format: 1536x864-SBGGR10_1X10/RAW - Selected CFE format: 1536x864-PC1B/RAW
+✅ UPS HAT (E) initialized successfully at address 0x2d
+📷 Initializing Picamera2...
+✅ Camera ready
+📋 Loading initial model: TorchScript Model
+🔄 Loading YOLO model: /home/yohan/rat_detection/best.torchscript
+WARNING ⚠️ Unable to automatically guess model task, assuming 'task=detect'. Explicitly define task for your model, i.e. 'task=detect', 'segment', 'classify','pose' or 'obb'.
+[2025-11-24 13:02:48] ✓ Stream started successfully (PID: 6178)
+[2025-11-24 13:02:50] ✓ Stream verified running
+[2025-11-24 13:02:50] ==========================================
+✅ Model loaded successfully
+
+======================================================================
+🚀 IPESTCONTROL STREAMING SERVER
+======================================================================
+📍 WebSocket:  ws://0.0.0.0:8765
+📍 HTTP API:   http://0.0.0.0:5000
+🎯 Model:      TorchScript Model
+📺 Resolution: (640, 480)  FPS: 5  Quality: 70%
+🔋 Battery:    47% 15.13V ⚡Charging
+🔁 Flip:       both
+======================================================================
+
+🔋 Battery: 47% 15.14V 1.31A ⚡Fast Charging
+✅ HTTP server started on port 5000
+✅ WebSocket server started on port 8765
+
+🟢 Server ready! Waiting for connections...
+
+Loading /home/yohan/rat_detection/best.torchscript for TorchScript inference...
+[2025-11-24 13:08:19] ==========================================
+[2025-11-24 13:08:19] Auto-start script triggered (force_restart=force)
+[2025-11-24 13:08:19] ✓ Connected to WiFi: M7PRO
+🔋 Battery: 47% 15.13V 1.23A ⚡Fast Charging
+🔋 Battery: 47% 15.15V 1.20A ⚡Fast Charging
+🔋 Battery: 47% 15.14V 1.23A ⚡Fast Charging
+🔋 Battery: 47% 15.17V 1.21A ⚡Fast Charging
+🔋 Battery: 48% 15.18V 1.22A ⚡Fast Charging
+🔋 Battery: 48% 15.17V 1.22A ⚡Fast Charging
+🔋 Battery: 48% 15.2V 1.20A ⚡Fast Charging
+🔋 Battery: 48% 15.19V 1.23A ⚡Fast Charging
+🔋 Battery: 49% 15.2V 1.23A ⚡Fast Charging
+🔋 Battery: 49% 15.22V 1.22A ⚡Fast Charging
+🔋 Battery: 49% 15.23V 1.22A ⚡Fast Charging
+🔍 Config change detected: switching to 2
+🔁 Hot-swapping to model: YOLOv8m (Medium)
+🔄 Loading YOLO model: /home/yohan/rat_detection/yolov8m.pt
+YOLOv8m summary (fused): 92 layers, 25,886,080 parameters, 0 gradients, 78.9 GFLOPs
+[2025-11-24 13:08:24] Checking internet connection...
+[2025-11-24 13:08:25] ✓ Internet connection verified
+[2025-11-24 13:08:25] 🔄 Force restart requested - restarting stream...
+[2025-11-24 13:08:25] 🚀 Starting stream.py...
+[2025-11-24 13:08:25] ⚠ Stopping existing stream processes...
+[2025-11-24 13:08:25]   Killing PID from file: 6178
+[2025-11-24 13:08:27] ✓ All stream processes terminated
+[1:26:51.892040276] [6562] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:330 [0mlibcamera v0.5.2+99-bfd68f78
+[1:26:51.900805805] [6565] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:720 [0mlibpisp version 1.3.0
+[1:26:51.901519813] [6565] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:499 [0mNo static properties available for 'imx708_noir'
+[1:26:51.901530369] [6565] [1;33m WARN [1;37mCameraSensorProperties [1;34mcamera_sensor_properties.cpp:501 [0mPlease consider updating the camera sensor properties database
+[1:26:51.903269556] [6565] [1;32m INFO [1;37mIPAProxy [1;34mipa_proxy.cpp:180 [0mUsing tuning file /usr/share/libcamera/ipa/rpi/pisp/imx708_noir.json
+[1:26:51.909747261] [6565] [1;33m WARN [1;37mCameraSensor [1;34mcamera_sensor_legacy.cpp:501 [0;32m'imx708_noir': [0mNo sensor delays found in static properties. Assuming unverified defaults.
+[1:26:51.910152340] [6565] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:220 [0mAdding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a' for pipeline handler rpi/pisp
+[1:26:51.910160859] [6565] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1179 [0mRegistered camera /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a to CFE device /dev/media2 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[1:26:51.913190320] [6562] [1;32m INFO [1;37mCamera [1;34mcamera.cpp:1215 [0mconfiguring streams: (0) 640x480-RGB888/SMPTE170M/Rec709/None/Full (1) 1536x864-BGGR_PISP_COMP1/RAW
+[1:26:51.913288599] [6565] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1483 [0mSensor: /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a - Selected sensor format: 1536x864-SBGGR10_1X10/RAW - Selected CFE format: 1536x864-PC1B/RAW
+[2025-11-24 13:08:30] ✓ Stream started successfully (PID: 6562)
+✅ UPS HAT (E) initialized successfully at address 0x2d
+📷 Initializing Picamera2...
+✅ Camera ready
+📋 Loading initial model: YOLOv8m (Medium)
+🔄 Loading YOLO model: /home/yohan/rat_detection/yolov8m.pt
+YOLOv8m summary (fused): 92 layers, 25,886,080 parameters, 0 gradients, 78.9 GFLOPs
+[2025-11-24 13:08:32] ✓ Stream verified running
+[2025-11-24 13:08:32] ==========================================

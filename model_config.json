@@ -1,0 +1,60 @@
+{
+  "models": [
+    {
+      "id": 1,
+      "name": "TorchScript Model",
+      "path": "/home/yohan/rat_detection/best.torchscript",
+      "description": "Optimized TorchScript model (fastest)",
+      "confidence_day": 0.6,
+      "confidence_night": 0.4,
+      "img_size": 320
+    },
+    {
+      "id": 2,
+      "name": "YOLOv8m (Medium)",
+      "path": "/home/yohan/rat_detection/yolov8m.pt",
+      "description": "YOLOv8 Medium - General purpose detection",
+      "confidence_day": 0.25,
+      "confidence_night": 0.2,
+      "img_size": 416
+    },
+    {
+      "id": 3,
+      "name": "YOLOv8n (Nano)",
+      "path": "yolov8n.pt",
+      "description": "Ultra-fast YOLOv8 nano (downloads on first use)",
+      "confidence_day": 0.25,
+      "confidence_night": 0.2,
+      "img_size": 320
+    },
+    {
+      "id": 4,
+      "name": "YOLOv8s (Small)",
+      "path": "yolov8s.pt",
+      "description": "Faster YOLOv8 small (downloads on first use)",
+      "confidence_day": 0.25,
+      "confidence_night": 0.2,
+      "img_size": 416
+    },
+    {
+      "id": 5,
+      "name": "Vaxel Rat Detector (Roboflow)",
+      "path": "/home/yohan/runs/detect/vaxel_rat_detector/weights/best.pt",
+      "description": "Trained on Roboflow Vaxel dataset - Detects 'Rat' class (90.5% recall, 74.8% mAP50) - 6.2MB lightweight model",
+      "confidence_day": 0.5,
+      "confidence_night": 0.35,
+      "img_size": 416
+    }
+  ],
+  "active_model_id": 2,
+  "settings": {
+    "resolution": [
+      640,
+      480
+    ],
+    "fps": 5,
+    "jpeg_quality": 70,
+    "brightness_threshold": 100,
+    "flip": "both"
+  }
+}
