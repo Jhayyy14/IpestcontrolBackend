@@ -1,0 +1,54 @@
+# --- OS / Editor junk ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# --- Logs / runtime output ---
+logs/
+*.log
+autostart.log
+watcher.log
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Build / temp ---
+dist/
+build/
+*.tmp
+*.temp
+
+# --- Raspberry Pi / Linux runtime ---
+*.pid
+
+# --- OPTIONAL: model artifacts (enable if you DON'T want them in git) ---
+# Comment OUT these lines if you actually want to store models in the repo.
+models/
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.torchscript
+best.torchscript
+
+# --- OPTIONAL: datasets (enable if they are large / reproducible) ---
+roboflow_rat/
