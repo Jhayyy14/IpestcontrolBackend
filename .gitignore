@@ -52,3 +52,9 @@ best.torchscript
 
 # --- OPTIONAL: datasets (enable if they are large / reproducible) ---
 roboflow_rat/
+
+# Security: never commit SSH keys
+Yohan
+Yohan.pub
+*.pem
+*.key
